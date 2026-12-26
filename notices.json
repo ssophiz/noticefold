@@ -1,0 +1,232 @@
+[
+  {
+    "id": "N01",
+    "program": "repair",
+    "title": "Repair voucher opens",
+    "published": "2026-12-01",
+    "effective": "2026-12-01",
+    "page": 1,
+    "official": true,
+    "claims": [
+      {
+        "field": "channel",
+        "value": "Oak desk, sealed envelope",
+        "replaces": [],
+        "quote": "Bring applications to the Oak desk in a sealed envelope."
+      },
+      {
+        "field": "deadline",
+        "value": "8 Jan 2027, 17:00 KST",
+        "replaces": [],
+        "quote": "The initial filing deadline is 8 Jan 2027, 17:00 KST."
+      },
+      {
+        "field": "proof",
+        "value": "One utility bill",
+        "replaces": [],
+        "quote": "Please supply one utility bill."
+      }
+    ]
+  },
+  {
+    "id": "N02",
+    "program": "repair",
+    "title": "Portal replaces the desk",
+    "published": "2026-12-08",
+    "effective": "2026-12-10",
+    "page": 2,
+    "official": true,
+    "claims": [
+      {
+        "field": "channel",
+        "value": "Cedar portal only",
+        "replaces": [
+          "N01"
+        ],
+        "quote": "From 10 December, use the Cedar portal only. The Oak desk will no longer take applications."
+      }
+    ]
+  },
+  {
+    "id": "N03",
+    "program": "repair",
+    "title": "Deadline extended",
+    "published": "2026-12-12",
+    "effective": "2026-12-12",
+    "page": 1,
+    "official": true,
+    "claims": [
+      {
+        "field": "deadline",
+        "value": "15 Jan 2027, 17:00 KST",
+        "replaces": [
+          "N01"
+        ],
+        "quote": "The revised filing deadline is 15 Jan 2027, 17:00 KST. There are no other changes in this notice."
+      }
+    ]
+  },
+  {
+    "id": "N04",
+    "program": "repair",
+    "title": "Flyer in a group chat",
+    "published": "2026-12-14",
+    "effective": "2026-12-14",
+    "page": 1,
+    "official": false,
+    "claims": [
+      {
+        "field": "channel",
+        "value": "Email the volunteer",
+        "replaces": [],
+        "quote": "Email the volunteer with your application."
+      },
+      {
+        "field": "proof",
+        "value": "Passport scan",
+        "replaces": [],
+        "quote": "A passport scan is required."
+      }
+    ]
+  },
+  {
+    "id": "N05",
+    "program": "repair",
+    "title": "Proof checklist",
+    "published": "2026-12-16",
+    "effective": "2026-12-16",
+    "page": 3,
+    "official": true,
+    "claims": [
+      {
+        "field": "proof",
+        "value": "Address letter only",
+        "replaces": [],
+        "quote": "An address letter only is accepted. Utility bills are not accepted."
+      }
+    ]
+  },
+  {
+    "id": "N06",
+    "program": "repair",
+    "title": "Conflicting lists resolved",
+    "published": "2026-12-19",
+    "effective": "2026-12-19",
+    "page": 1,
+    "official": true,
+    "claims": [
+      {
+        "field": "proof",
+        "value": "Tenancy letter only",
+        "replaces": [
+          "N01",
+          "N05"
+        ],
+        "quote": "Use a tenancy letter only. This replaces both prior proof lists. Do not include photo ID."
+      }
+    ]
+  },
+  {
+    "id": "N07",
+    "program": "repair",
+    "title": "Submissions suspended",
+    "published": "2026-12-20",
+    "effective": "2026-12-20",
+    "page": 1,
+    "official": true,
+    "claims": [
+      {
+        "field": "channel",
+        "value": "",
+        "replaces": [
+          "N02"
+        ],
+        "quote": "Cedar portal intake is suspended. No replacement channel has been announced."
+      }
+    ]
+  },
+  {
+    "id": "N08",
+    "program": "repair",
+    "title": "In-person intake reopens",
+    "published": "2026-12-21",
+    "effective": "2026-12-22",
+    "page": 2,
+    "official": true,
+    "claims": [
+      {
+        "field": "channel",
+        "value": "Maple desk, sealed envelope",
+        "replaces": [
+          "N07"
+        ],
+        "quote": "Starting 22 December, deliver a sealed envelope to the Maple desk."
+      }
+    ]
+  },
+  {
+    "id": "N09",
+    "program": "repair",
+    "title": "Reposted opening notice",
+    "published": "2026-12-23",
+    "effective": "2026-12-23",
+    "page": 1,
+    "official": false,
+    "claims": [
+      {
+        "field": "deadline",
+        "value": "8 Jan 2027, 17:00 KST",
+        "replaces": [],
+        "quote": "Applications close on 8 Jan 2027, 17:00 KST."
+      },
+      {
+        "field": "channel",
+        "value": "Oak desk, sealed envelope",
+        "replaces": [],
+        "quote": "Bring applications to the Oak desk in a sealed envelope."
+      }
+    ]
+  },
+  {
+    "id": "N10",
+    "program": "meal",
+    "title": "Meal voucher opens",
+    "published": "2026-12-02",
+    "effective": "2026-12-02",
+    "page": 1,
+    "official": true,
+    "claims": [
+      {
+        "field": "channel",
+        "value": "Linden counter only",
+        "replaces": [],
+        "quote": "Applications go to the Linden counter only."
+      },
+      {
+        "field": "deadline",
+        "value": "5 Jan 2027, 12:00 KST",
+        "replaces": [],
+        "quote": "Applications close at noon on 5 Jan 2027, 12:00 KST."
+      }
+    ]
+  },
+  {
+    "id": "N11",
+    "program": "meal",
+    "title": "One-week extension",
+    "published": "2026-12-17",
+    "effective": "2026-12-18",
+    "page": 2,
+    "official": true,
+    "claims": [
+      {
+        "field": "deadline",
+        "value": "12 Jan 2027, 12:00 KST",
+        "replaces": [
+          "N10"
+        ],
+        "quote": "The new deadline is 12 Jan 2027, 12:00 KST."
+      }
+    ]
+  }
+]

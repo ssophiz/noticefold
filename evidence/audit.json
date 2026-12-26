@@ -1,0 +1,651 @@
+{
+  "previous": {
+    "lang": "en",
+    "field": "proof",
+    "q": "What paperwork should I bring when I apply in person?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": false,
+    "grade": {
+      "passed": false,
+      "checks": {
+        "status": false,
+        "value": false,
+        "sources": false
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    },
+    "trace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "bff8488fc7acb161",
+        "parent_id": null,
+        "duration_ms": 2.619,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "agent.run",
+        "kind": "AGENT",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "a80aace0bfaa3a25",
+        "parent_id": "bff8488fc7acb161",
+        "duration_ms": 2.0628,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "bea90a515f0c0c19",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.7851,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "plan",
+        "kind": "CHAIN",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "8e5793da291bf1c8",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.043,
+        "status": "OK",
+        "attributes": {
+          "field": "channel"
+        }
+      },
+      {
+        "name": "retrieve",
+        "kind": "RETRIEVER",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "b94468efa3a12fcd",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0338,
+        "status": "OK",
+        "attributes": {
+          "field": "channel"
+        }
+      },
+      {
+        "name": "resolve",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "08e705e2e60aadb9",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0253,
+        "status": "OK",
+        "attributes": {
+          "count": 3
+        }
+      },
+      {
+        "name": "verify",
+        "kind": "GUARDRAIL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "d1256f15942f89f8",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0321,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      },
+      {
+        "name": "answer",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "9ac7f686ddebfc81",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0154,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      },
+      {
+        "name": "evaluate",
+        "kind": "EVALUATOR",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "a9286873e300026f",
+        "parent_id": "bff8488fc7acb161",
+        "duration_ms": 0.2508,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      }
+    ]
+  },
+  "current": {
+    "lang": "en",
+    "field": "proof",
+    "q": "What paperwork should I bring when I apply in person?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    },
+    "trace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "eb54f2f2ffde924a",
+        "parent_id": null,
+        "duration_ms": 3307.7154,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "agent.run",
+        "kind": "AGENT",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "4dabff819b75a08d",
+        "parent_id": "eb54f2f2ffde924a",
+        "duration_ms": 2.8105,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "d3264b2b119806d8",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 1.7967,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "plan",
+        "kind": "CHAIN",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "24e06265b8b4b21b",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 0.0252,
+        "status": "OK",
+        "attributes": {
+          "field": "proof"
+        }
+      },
+      {
+        "name": "retrieve",
+        "kind": "RETRIEVER",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "680ce5101a32e55a",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 0.0267,
+        "status": "OK",
+        "attributes": {
+          "field": "proof"
+        }
+      },
+      {
+        "name": "resolve",
+        "kind": "TOOL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "c7a5fcfdcd6e74ef",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 0.0463,
+        "status": "OK",
+        "attributes": {
+          "count": 3
+        }
+      },
+      {
+        "name": "verify",
+        "kind": "GUARDRAIL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "4b66ef6ddcafaa4f",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 0.0353,
+        "status": "OK",
+        "attributes": {
+          "status": "hold"
+        }
+      },
+      {
+        "name": "human.review",
+        "kind": "TOOL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "58c072e87125dabe",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 0.0138,
+        "status": "OK",
+        "attributes": {
+          "count": 2
+        }
+      },
+      {
+        "name": "answer",
+        "kind": "TOOL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "752ac5459393b0a6",
+        "parent_id": "4dabff819b75a08d",
+        "duration_ms": 0.0132,
+        "status": "OK",
+        "attributes": {
+          "status": "hold"
+        }
+      },
+      {
+        "name": "evaluate",
+        "kind": "EVALUATOR",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "ba0070ec083b067c",
+        "parent_id": "eb54f2f2ffde924a",
+        "duration_ms": 3304.2912,
+        "status": "OK",
+        "attributes": {
+          "status": "hold"
+        }
+      },
+      {
+        "name": "guard",
+        "kind": "GUARDRAIL",
+        "trace_id": "3739f95c5921c3053ab0843632ce1834",
+        "span_id": "57358460543c1bab",
+        "parent_id": "eb54f2f2ffde924a",
+        "duration_ms": 0.0254,
+        "status": "OK",
+        "attributes": {
+          "field": "proof",
+          "passed": true
+        }
+      }
+    ]
+  },
+  "before": 37,
+  "field_grade": {
+    "passed": true,
+    "checks": {
+      "status": true,
+      "value": true,
+      "sources": true
+    },
+    "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+  },
+  "marked": {
+    "passed": false,
+    "checks": {
+      "status": false,
+      "value": false,
+      "sources": false
+    },
+    "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+  },
+  "engine": "Future AGI ai-evaluation 1.1.0 · local / equals",
+  "archive": {
+    "url": "https://www.gov.uk/international-development-funding/evaluating-uk-southern-africa-higher-education-research-partnerships",
+    "days": [
+      {
+        "day": "2025-12-11",
+        "status": "hold",
+        "value": "",
+        "sources": [],
+        "rows": [],
+        "verified": true,
+        "eval": {
+          "passed": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "day": "2025-12-28",
+        "status": "answer",
+        "value": "9 Jan 2026",
+        "sources": [
+          "UK1"
+        ],
+        "rows": [
+          {
+            "id": "UK1",
+            "title": "FCDO · tender deadline",
+            "page": 1,
+            "published": "2025-12-12",
+            "effective": "2025-12-12",
+            "official": true,
+            "field": "deadline",
+            "quote": "previously 9 January 2026",
+            "value": "9 Jan 2026",
+            "replaces": [],
+            "state": "active"
+          }
+        ],
+        "verified": true,
+        "eval": {
+          "passed": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "day": "2025-12-29",
+        "status": "answer",
+        "value": "23 Jan 2026",
+        "sources": [
+          "UK2"
+        ],
+        "rows": [
+          {
+            "id": "UK1",
+            "title": "FCDO · tender deadline",
+            "page": 1,
+            "published": "2025-12-12",
+            "effective": "2025-12-12",
+            "official": true,
+            "field": "deadline",
+            "quote": "previously 9 January 2026",
+            "value": "9 Jan 2026",
+            "replaces": [],
+            "state": "replaced",
+            "by": "UK2"
+          },
+          {
+            "id": "UK2",
+            "title": "FCDO · tender deadline",
+            "page": 1,
+            "published": "2025-12-29",
+            "effective": "2025-12-29",
+            "official": true,
+            "field": "deadline",
+            "quote": "extended to 11:59pm UK time on 23 January 2026",
+            "value": "23 Jan 2026",
+            "replaces": [
+              "UK1"
+            ],
+            "state": "active"
+          }
+        ],
+        "verified": true,
+        "eval": {
+          "passed": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      }
+    ]
+  },
+  "revisited": {
+    "total": 40,
+    "passed": 40,
+    "misses": [],
+    "by_language": {
+      "en": [
+        20,
+        20
+      ],
+      "ko": [
+        20,
+        20
+      ]
+    }
+  },
+  "fresh": {
+    "total": 32,
+    "passed": 25,
+    "misses": [
+      {
+        "q": "Where do I turn in my home repair voucher form?",
+        "lang": "en",
+        "field": "channel",
+        "observed": "unknown",
+        "answer": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "expected": {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "q": "Do I need a quote from a contractor to apply?",
+        "lang": "en",
+        "field": "proof",
+        "observed": "unknown",
+        "answer": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "expected": {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N01",
+            "N05"
+          ]
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": true,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "q": "접수하러 직접 가야 돼요, 아니면 인터넷으로도 돼요?",
+        "lang": "ko",
+        "field": "channel",
+        "observed": "unknown",
+        "answer": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "expected": {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "q": "When will I hear back about my application?",
+        "lang": "en",
+        "field": "unknown",
+        "observed": "deadline",
+        "answer": {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        "expected": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "q": "How long have I got to get my form in?",
+        "lang": "en",
+        "field": "deadline",
+        "observed": "unknown",
+        "answer": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "expected": {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "q": "집수리 바우처 신청하는 방법 좀 알려 주세요.",
+        "lang": "ko",
+        "field": "channel",
+        "observed": "unknown",
+        "answer": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "expected": {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      },
+      {
+        "q": "What can I use to show that I own the house?",
+        "lang": "en",
+        "field": "proof",
+        "observed": "unknown",
+        "answer": {
+          "status": "clarify",
+          "value": "",
+          "sources": []
+        },
+        "expected": {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N01",
+            "N05"
+          ]
+        },
+        "passes": false,
+        "grade": {
+          "passed": false,
+          "checks": {
+            "status": false,
+            "value": true,
+            "sources": false
+          },
+          "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+        }
+      }
+    ],
+    "by_language": {
+      "en": [
+        11,
+        16
+      ],
+      "ko": [
+        14,
+        16
+      ]
+    }
+  }
+}

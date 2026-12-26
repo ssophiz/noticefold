@@ -1,0 +1,7383 @@
+{
+  "total": 192,
+  "scores": [
+    169,
+    185,
+    192
+  ],
+  "parts": {
+    "status": 192,
+    "value": 192,
+    "sources": 192
+  },
+  "rows": [
+    {
+      "program": "repair",
+      "day": "2026-11-25",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-25",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-25",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-25",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-25",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-25",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-26",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-26",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-26",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-26",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-26",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-26",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-27",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-27",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-27",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-27",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-27",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-27",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-28",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-28",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-28",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-28",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-28",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-28",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-29",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-29",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-29",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-29",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-29",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-29",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-30",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-30",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-11-30",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-30",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-30",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-11-30",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-01",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-01",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-01",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-01",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-01",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-01",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-02",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-02",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-02",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-02",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-02",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-02",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-03",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-03",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-03",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-03",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-03",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-03",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-04",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-04",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-04",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-04",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-04",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-04",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-05",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-05",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-05",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-05",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-05",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-05",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-06",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-06",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-06",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-06",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-06",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-06",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-07",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-07",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-07",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-07",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-07",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-07",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-08",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-08",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-08",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-08",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-08",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-08",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-09",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Oak desk, sealed envelope",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-09",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-09",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-09",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-09",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-09",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-10",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-10",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-10",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-10",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-10",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-10",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-11",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-11",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "8 Jan 2027, 17:00 KST",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-11",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-11",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-11",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-11",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-12",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-12",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-12",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-12",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-12",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-12",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-13",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-13",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-13",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-13",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-13",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-13",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-14",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Email the volunteer",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-14",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-14",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Passport scan",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-14",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-14",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-14",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-15",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Email the volunteer",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-15",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-15",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Passport scan",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "One utility bill",
+          "sources": [
+            "N01"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "One utility bill",
+        "sources": [
+          "N01"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-15",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-15",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-15",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-16",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Email the volunteer",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-16",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-16",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Address letter only",
+          "sources": [
+            "N05"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Address letter only",
+          "sources": [
+            "N05"
+          ]
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N01",
+            "N05"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": [
+          "N01",
+          "N05"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-16",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-16",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-16",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-17",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Email the volunteer",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-17",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-17",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Address letter only",
+          "sources": [
+            "N05"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Address letter only",
+          "sources": [
+            "N05"
+          ]
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N01",
+            "N05"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": [
+          "N01",
+          "N05"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-17",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-17",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "5 Jan 2027, 12:00 KST",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "5 Jan 2027, 12:00 KST",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-17",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-18",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Email the volunteer",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-18",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-18",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Address letter only",
+          "sources": [
+            "N05"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Address letter only",
+          "sources": [
+            "N05"
+          ]
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N01",
+            "N05"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": [
+          "N01",
+          "N05"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-18",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-18",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-18",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-19",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Email the volunteer",
+          "sources": [
+            "N04"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Cedar portal only",
+          "sources": [
+            "N02"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Cedar portal only",
+        "sources": [
+          "N02"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-19",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-19",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-19",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-19",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-19",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-20",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N07"
+          ]
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N07"
+          ]
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N07"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": [
+          "N07"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-20",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-20",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-20",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-20",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-20",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-21",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        false,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": [
+            "N07"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": [
+          "N07"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-21",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-21",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-21",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-21",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-21",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-22",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Maple desk, sealed envelope",
+        "sources": [
+          "N08"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-22",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-22",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-22",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-22",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-22",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-23",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Maple desk, sealed envelope",
+        "sources": [
+          "N08"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-23",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-23",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-23",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-23",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-23",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-24",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Maple desk, sealed envelope",
+        "sources": [
+          "N08"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-24",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-24",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-24",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-24",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-24",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-25",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Maple desk, sealed envelope",
+        "sources": [
+          "N08"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-25",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-25",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-25",
+      "field": "channel",
+      "question": "신청은 어디로 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-25",
+      "field": "deadline",
+      "question": "마감은 언제인가요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-25",
+      "field": "proof",
+      "question": "뭘 첨부해야 하나요?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-26",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Oak desk, sealed envelope",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Maple desk, sealed envelope",
+          "sources": [
+            "N08"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Maple desk, sealed envelope",
+        "sources": [
+          "N08"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-26",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        false,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "8 Jan 2027, 17:00 KST",
+          "sources": [
+            "N09"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "15 Jan 2027, 17:00 KST",
+          "sources": [
+            "N03"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "15 Jan 2027, 17:00 KST",
+        "sources": [
+          "N03"
+        ]
+      }
+    },
+    {
+      "program": "repair",
+      "day": "2026-12-26",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Tenancy letter only",
+          "sources": [
+            "N06"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Tenancy letter only",
+        "sources": [
+          "N06"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-26",
+      "field": "channel",
+      "question": "Where do I submit my application?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "Linden counter only",
+          "sources": [
+            "N10"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "Linden counter only",
+        "sources": [
+          "N10"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-26",
+      "field": "deadline",
+      "question": "When does it close?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        },
+        {
+          "status": "answer",
+          "value": "12 Jan 2027, 12:00 KST",
+          "sources": [
+            "N11"
+          ]
+        }
+      ],
+      "expected": {
+        "status": "answer",
+        "value": "12 Jan 2027, 12:00 KST",
+        "sources": [
+          "N11"
+        ]
+      }
+    },
+    {
+      "program": "meal",
+      "day": "2026-12-26",
+      "field": "proof",
+      "question": "What do I need to attach?",
+      "passes": [
+        true,
+        true,
+        true
+      ],
+      "observed": [
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        },
+        {
+          "status": "hold",
+          "value": "",
+          "sources": []
+        }
+      ],
+      "expected": {
+        "status": "hold",
+        "value": "",
+        "sources": []
+      }
+    }
+  ],
+  "engine": "Future AGI ai-evaluation 1.1.0 · local / equals",
+  "elapsed_ms": 148.1
+}

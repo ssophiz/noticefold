@@ -1,0 +1,1392 @@
+[
+  {
+    "lang": "ko",
+    "field": "proof",
+    "q": "집수리 바우처 신청할 때 어떤 서류를 챙겨야 하나요?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "unknown",
+    "q": "Can I update my mailing address after I apply?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "channel",
+    "q": "주택 수리비 지원 신청서는 어디에 내면 돼요?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "deadline",
+    "q": "What's the last day to file for a home repair voucher?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "proof",
+    "q": "Which documents do I need to send with the form?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "unknown",
+    "q": "신청이 거절됐는데 이의 신청은 어떻게 해요?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "channel",
+    "q": "Where do I turn in my repair voucher application?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "deadline",
+    "q": "이번 집수리 지원 접수는 언제 마감되나요?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "channel",
+    "q": "Is there a website where I can apply for the voucher?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "proof",
+    "q": "신청서 말고 따로 내야 하는 증빙 자료가 뭔가요?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "deadline",
+    "q": "바우처 신청서를 늦어도 며칠까지 내야 해요?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "unknown",
+    "q": "Can I get reimbursed for repairs I've already paid for?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "deadline",
+    "q": "When do you stop taking applications this round?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "channel",
+    "q": "집수리 바우처는 온라인으로도 신청할 수 있나요?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "unknown",
+    "q": "바우처로 보일러도 교체할 수 있어요?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "proof",
+    "q": "What paperwork should I bring when I apply in person?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": false,
+    "grade": {
+      "passed": false,
+      "checks": {
+        "status": false,
+        "value": false,
+        "sources": false
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    },
+    "trace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "bff8488fc7acb161",
+        "parent_id": null,
+        "duration_ms": 2.619,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "agent.run",
+        "kind": "AGENT",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "a80aace0bfaa3a25",
+        "parent_id": "bff8488fc7acb161",
+        "duration_ms": 2.0628,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "bea90a515f0c0c19",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.7851,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "plan",
+        "kind": "CHAIN",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "8e5793da291bf1c8",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.043,
+        "status": "OK",
+        "attributes": {
+          "field": "channel"
+        }
+      },
+      {
+        "name": "retrieve",
+        "kind": "RETRIEVER",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "b94468efa3a12fcd",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0338,
+        "status": "OK",
+        "attributes": {
+          "field": "channel"
+        }
+      },
+      {
+        "name": "resolve",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "08e705e2e60aadb9",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0253,
+        "status": "OK",
+        "attributes": {
+          "count": 3
+        }
+      },
+      {
+        "name": "verify",
+        "kind": "GUARDRAIL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "d1256f15942f89f8",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0321,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      },
+      {
+        "name": "answer",
+        "kind": "TOOL",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "9ac7f686ddebfc81",
+        "parent_id": "a80aace0bfaa3a25",
+        "duration_ms": 0.0154,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      },
+      {
+        "name": "evaluate",
+        "kind": "EVALUATOR",
+        "trace_id": "972bfb564c6f487070f1447be6faf9a9",
+        "span_id": "a9286873e300026f",
+        "parent_id": "bff8488fc7acb161",
+        "duration_ms": 0.2508,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      }
+    ]
+  },
+  {
+    "lang": "ko",
+    "field": "channel",
+    "q": "직접 가서 접수하려면 어느 창구로 가야 하나요?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": false,
+    "grade": {
+      "passed": false,
+      "checks": {
+        "status": false,
+        "value": false,
+        "sources": false
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    },
+    "trace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "bd2142b03414987f0d3b263c8c1704db",
+        "span_id": "136bb50262bec258",
+        "parent_id": null,
+        "duration_ms": 1.1003,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "agent.run",
+        "kind": "AGENT",
+        "trace_id": "bd2142b03414987f0d3b263c8c1704db",
+        "span_id": "f7d9f45f26bb0f28",
+        "parent_id": "136bb50262bec258",
+        "duration_ms": 0.7581,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "bd2142b03414987f0d3b263c8c1704db",
+        "span_id": "d96eadd08fef05dd",
+        "parent_id": "f7d9f45f26bb0f28",
+        "duration_ms": 0.1043,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "plan",
+        "kind": "CHAIN",
+        "trace_id": "bd2142b03414987f0d3b263c8c1704db",
+        "span_id": "383c0c8da55fa156",
+        "parent_id": "f7d9f45f26bb0f28",
+        "duration_ms": 0.0214,
+        "status": "OK",
+        "attributes": {
+          "field": "unknown"
+        }
+      },
+      {
+        "name": "answer",
+        "kind": "TOOL",
+        "trace_id": "bd2142b03414987f0d3b263c8c1704db",
+        "span_id": "591651b5cff80038",
+        "parent_id": "f7d9f45f26bb0f28",
+        "duration_ms": 0.1131,
+        "status": "OK",
+        "attributes": {
+          "status": "clarify"
+        }
+      }
+    ]
+  },
+  {
+    "lang": "en",
+    "field": "proof",
+    "q": "Do you have a checklist of the evidence required for a repair voucher?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "unknown",
+    "q": "How long does it take to hear back once I've applied?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "deadline",
+    "q": "주택 수리비 신청 기한이 어떻게 되죠?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "proof",
+    "q": "집수리 지원을 받으려면 뭘 서류로 제출해야 하죠?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "channel",
+    "q": "Can I mail in the form or do I have to come in?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "deadline",
+    "q": "What date does the application window close?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "unknown",
+    "q": "접수한 뒤에 연락처를 바꿀 수 있을까요?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "deadline",
+    "q": "How late in the month can I still submit my voucher request?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "unknown",
+    "q": "집수리 지원은 어디서 신청하고 마감은 언제예요?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "proof",
+    "q": "바우처 신청에 필요한 구비 서류 목록을 알려 주세요.",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "channel",
+    "q": "Which office handles applications for the home repair program?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "deadline",
+    "q": "올해 집수리 바우처는 언제까지 신청을 받아요?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "unknown",
+    "q": "How much of the repair bill will the voucher cover?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "proof",
+    "q": "What proof do you ask for from people applying for repair assistance?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "channel",
+    "q": "신청서를 우편으로 보내도 접수가 되나요?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "unknown",
+    "q": "이미 낸 공사비도 돌려받을 수 있나요?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "channel",
+    "q": "How do I submit my request for a repair voucher?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "channel",
+    "q": "집수리 지원은 어디서 신청하는 거예요?",
+    "observed": "channel",
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "proof",
+    "q": "Which records need to be attached to my voucher application?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": false,
+    "grade": {
+      "passed": false,
+      "checks": {
+        "status": false,
+        "value": true,
+        "sources": false
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    },
+    "trace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "4c20d715c73536363914acb18377173c",
+        "span_id": "3bf67032ca841829",
+        "parent_id": null,
+        "duration_ms": 0.7364,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "agent.run",
+        "kind": "AGENT",
+        "trace_id": "4c20d715c73536363914acb18377173c",
+        "span_id": "0a4fd26fa0890422",
+        "parent_id": "3bf67032ca841829",
+        "duration_ms": 0.4875,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "4c20d715c73536363914acb18377173c",
+        "span_id": "f7590866189a0cbb",
+        "parent_id": "0a4fd26fa0890422",
+        "duration_ms": 0.0672,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "plan",
+        "kind": "CHAIN",
+        "trace_id": "4c20d715c73536363914acb18377173c",
+        "span_id": "8f1d7fced963a6cd",
+        "parent_id": "0a4fd26fa0890422",
+        "duration_ms": 0.0141,
+        "status": "OK",
+        "attributes": {
+          "field": "unknown"
+        }
+      },
+      {
+        "name": "answer",
+        "kind": "TOOL",
+        "trace_id": "4c20d715c73536363914acb18377173c",
+        "span_id": "c437727a884a0681",
+        "parent_id": "0a4fd26fa0890422",
+        "duration_ms": 0.0125,
+        "status": "OK",
+        "attributes": {
+          "status": "clarify"
+        }
+      }
+    ]
+  },
+  {
+    "lang": "ko",
+    "field": "deadline",
+    "q": "신청 가능한 마지막 날이 언제인지 궁금합니다.",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "deadline",
+    "q": "Is there a cutoff date for getting my repair application in?",
+    "observed": "deadline",
+    "answer": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "expected": {
+      "status": "answer",
+      "value": "15 Jan 2027, 17:00 KST",
+      "sources": [
+        "N03"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "ko",
+    "field": "proof",
+    "q": "집수리 바우처 신청서에 어떤 서류를 첨부하면 될까요?",
+    "observed": "proof",
+    "answer": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "expected": {
+      "status": "hold",
+      "value": "",
+      "sources": [
+        "N01",
+        "N05"
+      ]
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  },
+  {
+    "lang": "en",
+    "field": "unknown",
+    "q": "Where should I apply and what documents will I need?",
+    "observed": "unknown",
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "expected": {
+      "status": "clarify",
+      "sources": [],
+      "value": ""
+    },
+    "passes": true,
+    "grade": {
+      "passed": true,
+      "checks": {
+        "status": true,
+        "value": true,
+        "sources": true
+      },
+      "engine": "Future AGI ai-evaluation 1.1.0 · local / equals"
+    }
+  }
+]

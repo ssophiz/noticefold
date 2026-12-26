@@ -1,0 +1,6 @@
+# Future AGI's public offline evaluator. Its OpenAI 1.x constraint needs
+# a compatible LiteLLM release even though this app never invokes a model.
+ai-evaluation==1.1.0
+litellm==1.79.3
+# Match the trace SDK's OpenTelemetry family in requirements-trace.txt.
+opentelemetry-exporter-otlp==1.45.3

@@ -1,0 +1,38 @@
+--- a/intent.py
++++ b/intent.py
+@@ -85,7 +85,7 @@
+     r"\b(where|portals?|site|website|channel|address|inbox|link|mail|online|email|"
+     r"in person|by post|which office|how (?:can|do|should) (?:i|we) (?:apply|send|submit|file))\b|"
+     r"어디|어느 곳|포털|링크|접수처|신청처|제출처|경로|이메일|주소|우편|방문|사이트|온라인|"
+-    r"(?:신청|접수|제출)\s*방법|어떻게\s*(?:접수|제출|신청)"
++    r"(?:신청|접수|제출)\s*방법|어떻게\s*(?:접수|제출|신청)|(?:어느|어떤|무슨)\s*창구"
+ )
+ _ITEM = re.compile(
+     r"\b(documents?|papers?|proof|evidence|identification|id|photo|attachments?|receipt|"
+@@ -145,6 +145,12 @@
+     s = re.sub(r"\b(?:proof|evidence|verification) of (?:my |your |current |residential )*address\b", "proof", s)
+     s = re.sub(r"주소(?:지)?\s*(?:증명|증빙)", "증빙", s)
+     s = re.sub(r"\bwhen (?:i|we) (?:apply|submit|register)\b", "", s)
++    # A filing mode in the subordinate clause need not be the thing asked for.
++    # Keep an explicit second question intact so the caller can abstain.
++    focused = re.match(r"^(?:what|which) (?:supporting )?(?:papers|documents|paperwork|files|records|attachments|proof)\b", s)
++    if focused and re.search(r"\b(?:bring|provide|needed|required|supply|attach(?:ed)?|upload|submit|include)\b",s):
++        if not _TIME.search(s) and not re.search(r"\b(?:where|which office|which portal|which site|what address|what channel|how)\b",s):
++            return {"proof"}
+     return {name for name, pattern in (("deadline", _TIME), ("channel", _ROUTE), ("proof", _ITEM))
+             if pattern.search(s)}
+ 
+@@ -168,7 +174,12 @@
+         return abstain
+     if len(hints) > 1:
+         hints.discard("proof")
+-    vec = _vector(_features(re.sub(r"\bvouchers?\b", "", clean)), _IDF)
++    feature_text = re.sub(r"\bvouchers?\b", "", clean)
++    if "proof" in hints:
++        feature_text = re.sub(r"\b(?:paperwork|records)\b", "documents", feature_text)
++    if "channel" in hints:
++        feature_text = re.sub(r"(?:어느|어떤|무슨)\s*창구", "어디", feature_text)
++    vec = _vector(_features(feature_text), _IDF)
+     if not vec:
+         return abstain
+     groups = {label: [] for label in _EXAMPLES}

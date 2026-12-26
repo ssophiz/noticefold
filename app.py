@@ -6,6 +6,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from agent import run, new_trace, NOTICES, FIELDS, ENGINE, PROGRAMS, MODEL, iso_day
 from bench import score, benchmark, EVAL_ENGINE
+from focus import prompt
+from intake import chosen
 
 ASSETS=Path(__file__).resolve().parent/'site'
 STATIC={'/':'index.html','/style.css':'style.css','/app.js':'app.js','/mark.svg':'mark.svg'}
@@ -63,7 +65,14 @@ class Handler(BaseHTTPRequestHandler):
             length=int(self.headers.get('Content-Length',0))
             if not 0<length<4096: raise ValueError
             data=json.loads(self.rfile.read(length))
-            if self.path=='/ask':return self.respond(200,perform(data))
+            if self.path=='/topic':return self.respond(200,prompt(data))
+            if self.path=='/rule':
+                result=perform(chosen(data))
+                result['origin']='explicit topic'
+                return self.respond(200,result)
+            if self.path=='/pairs':
+                from paired_eval import paired
+                return self.respond(200,paired())
             if self.path=='/bench':return self.respond(200,benchmark())
             if self.path=='/audit':
                 from replay import audit

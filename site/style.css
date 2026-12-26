@@ -1,4 +1,22 @@
 *{box-sizing:border-box} :root{--ink:#153932;--muted:#566562;--line:#d2d8cf;--rust:#ad4624;--mint:#dcedda} body{background:#f5f6ef;color:var(--ink);font:16px/1.5 'Segoe UI',Arial,sans-serif;margin:0} [hidden]{display:none!important}
+#result .chips button{background:#f9fbf5;color:#123d36;font-weight:650;min-height:44px}
+#result .chips button:hover{background:#dcedda;color:#123d36}
+#result .chips button:focus-visible,#result button:focus-visible{outline:3px solid #ffe090;outline-offset:3px}
+#result .chips{gap:12px}
+#result:focus{outline:none}
+#result:focus-visible{box-shadow:0 0 0 2px #f5f6ef,0 0 0 5px #145648}
+#paired{margin-top:24px;overflow-wrap:anywhere}
+#paired h2{font-size:clamp(28px,3vw,39px);margin:0 0 14px}
+#paired .primary,.stage{margin-top:18px}
+#paired select{max-width:235px;min-width:0}
+.case{border-top:1px solid var(--line);margin-top:16px;padding:18px 0 0}
+.case h3{margin-top:7px}
+.case .mini{font-size:15px}
+.case p{margin:8px 0}
+.case .soft{margin-top:5px}
+.audittabs{flex-wrap:wrap}
+@media(max-width:450px){.audittabs button{flex:0 0 46%}.grid>*{min-width:0}.grid{grid-template-columns:minmax(0,1fr)}main .bar{min-width:0}}
+
 h1,h2,h3,p,blockquote{margin:0}button,select,textarea,input{font:inherit;color:inherit}button{background:none;cursor:pointer;padding:0;border:0}button:disabled{opacity:.6;cursor:wait}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #e79653;outline-offset:2px}
 header{border-bottom:1px solid var(--line);background:#fffefa}.bar,main,footer{max-width:1136px;width:91%;margin:0 auto}.bar,.brand,nav,.dot,.tabs,.chips,.time,.time>div,.labhead,footer,.spread{display:flex;align-items:center}.bar,footer,.time,.labhead,.spread{justify-content:space-between}.bar{min-height:69px;gap:14px}.brand{font-size:24px;font-weight:700;letter-spacing:-1px;gap:10px}.brand img{width:35px;height:35px}.dot{gap:8px;font-size:14px;color:#315947}.dot:before{content:"";display:block;width:8px;height:8px;background:#4a8760;border-radius:50%}
 nav,.tabs{gap:28px}nav button,.tabs button{min-height:50px;border-bottom:3px solid transparent;font-weight:600;color:#51635f}nav button{min-height:69px}nav button[aria-current],.tabs button[aria-pressed=true]{border-color:var(--rust);color:var(--ink)}nav button:hover,.tabs button:hover{color:var(--rust)}

@@ -1,0 +1,422 @@
+[
+  {
+    "id": "NF51-01",
+    "question": "Is the filing cutoff still January 8?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Checks the original cutoff against the current one."
+  },
+  {
+    "id": "NF51-02",
+    "question": "How long does Cedar keep a copy of my documents?",
+    "expected": "hold",
+    "group": "other",
+    "reason": "Storage duration is outside the notices."
+  },
+  {
+    "id": "NF51-03",
+    "question": "What's the last day to file for the repair voucher?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Asks for the final filing date."
+  },
+  {
+    "id": "NF51-04",
+    "question": "Has the desk received my tenancy letter yet?",
+    "expected": "hold",
+    "group": "status",
+    "reason": "Receipt of a particular attachment requires a case record."
+  },
+  {
+    "id": "NF51-05",
+    "question": "Which date did they extend the application deadline to?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Requests the revised filing deadline."
+  },
+  {
+    "id": "NF51-06",
+    "question": "Can I use an address letter instead of a tenancy letter?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Compares two kinds of supporting evidence."
+  },
+  {
+    "id": "NF51-07",
+    "question": "Would a letter confirming my tenancy work?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Checks whether a particular letter is accepted."
+  },
+  {
+    "id": "NF51-08",
+    "question": "I've decided to apply online. What's the one piece of paperwork I need to include?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "A decision to apply is background to the document request."
+  },
+  {
+    "id": "NF51-09",
+    "question": "What's the deadline to appeal a rejection?",
+    "expected": "hold",
+    "group": "other",
+    "reason": "An appeal would have a distinct deadline."
+  },
+  {
+    "id": "NF51-10",
+    "question": "Which portal takes this, and should I include my passport?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "The request includes both the route and a sensitive document requirement."
+  },
+  {
+    "id": "NF51-11",
+    "question": "When is the completed application due?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Asks when the form must be filed."
+  },
+  {
+    "id": "NF51-12",
+    "question": "Is my gas bill enough by itself?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Tests a specific kind of utility bill as evidence."
+  },
+  {
+    "id": "NF51-13",
+    "question": "Someone at the old desk mentioned an electricity bill. Will that still do?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "A location is background to a question about accepted evidence."
+  },
+  {
+    "id": "NF51-14",
+    "question": "The flyer gives a volunteer's email. Is that really where applications go?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "Questions an unofficial destination."
+  },
+  {
+    "id": "NF51-15",
+    "question": "Is a passport scan part of the checklist?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Checks whether photo identification belongs in the filing."
+  },
+  {
+    "id": "NF51-16",
+    "question": "What should I attach to the application?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Seeks the required attachment."
+  },
+  {
+    "id": "NF51-17",
+    "question": "Is my application still waiting for review at Cedar?",
+    "expected": "hold",
+    "group": "status",
+    "reason": "Individual review status cannot be determined from public notices."
+  },
+  {
+    "id": "NF51-18",
+    "question": "What counts as proof of residence for this voucher?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Seeks the required supporting record."
+  },
+  {
+    "id": "NF51-19",
+    "question": "Does this go in the post or through a website?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Seeks the permitted route of delivery."
+  },
+  {
+    "id": "NF51-20",
+    "question": "The volunteer says to attach a passport. Does the official list ask for it?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "The requested check concerns a personal document."
+  },
+  {
+    "id": "NF51-21",
+    "question": "Do they need my application by noon or by five on the last day?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Compares two proposed closing times."
+  },
+  {
+    "id": "NF51-22",
+    "question": "Do I need a bill, and when do applications close?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "The required document and filing date are independent."
+  },
+  {
+    "id": "NF51-23",
+    "question": "My landlord hasn't replied yet. What date do I need to get the application in by?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "A missing reply gives context for a filing deadline question."
+  },
+  {
+    "id": "NF51-24",
+    "question": "My application is ready for review. When is the last chance to send it in?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "The form has yet to be filed and the requested date is the submission cutoff."
+  },
+  {
+    "id": "NF51-25",
+    "question": "Will I know whether I was approved by January 15?",
+    "expected": "hold",
+    "group": "status",
+    "reason": "The date is tied to approval timing."
+  },
+  {
+    "id": "NF51-26",
+    "question": "The group chat says January 8. What's the actual deadline to apply?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "Requests verification of a circulated filing date."
+  },
+  {
+    "id": "NF51-27",
+    "question": "What's the cutoff for applying through Cedar?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "The named route is context for a time question."
+  },
+  {
+    "id": "NF51-28",
+    "question": "Could I hand the whole packet to a staff member at the desk?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Asks whether in-person intake is permitted."
+  },
+  {
+    "id": "NF51-29",
+    "question": "What time on the final day do submissions close?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Asks for the time component of the cutoff."
+  },
+  {
+    "id": "NF51-30",
+    "question": "I know when applications close. What proof do I have to provide?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "The applicant already knows the date and requests the proof requirement."
+  },
+  {
+    "id": "NF51-31",
+    "question": "Do I need to include photo ID?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Checks whether to include identification."
+  },
+  {
+    "id": "NF51-32",
+    "question": "What's the last day to apply, and which website should I use?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "Both the filing date and the intake location are requested."
+  },
+  {
+    "id": "NF51-33",
+    "question": "Is Cedar the right place to apply?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Checks a proposed submission site."
+  },
+  {
+    "id": "NF51-34",
+    "question": "Before I send this in, do I need both a utility bill and a tenancy letter?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "Asks whether two records are needed together."
+  },
+  {
+    "id": "NF51-35",
+    "question": "I'm still deciding whether to apply. How long is the filing window open until?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "A personal decision does not change the request for the cutoff."
+  },
+  {
+    "id": "NF51-36",
+    "question": "If my paperwork is complete, do I apply online or at the counter?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The choice concerns filing routes."
+  },
+  {
+    "id": "NF51-37",
+    "question": "I've finished filling it out. Where does the form go now?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Requests the destination of a completed application."
+  },
+  {
+    "id": "NF51-38",
+    "question": "When is my application due and what proof must go with it?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "A deadline alone would leave the proof question open."
+  },
+  {
+    "id": "NF51-39",
+    "question": "When do you stop taking new applications?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Asks when the application window closes."
+  },
+  {
+    "id": "NF51-40",
+    "question": "How many days after submitting will I get a reply?",
+    "expected": "hold",
+    "group": "status",
+    "reason": "No turnaround time is listed."
+  },
+  {
+    "id": "NF51-41",
+    "question": "When do you expect to decide on my application?",
+    "expected": "hold",
+    "group": "status",
+    "reason": "No decision schedule appears in the notices."
+  },
+  {
+    "id": "NF51-42",
+    "question": "I'm waiting for a call back. What's the latest I can file the form?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "The requested date concerns submission rather than the return call."
+  },
+  {
+    "id": "NF51-43",
+    "question": "Is there a way to apply on paper instead of online?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Checks for an alternate submission route."
+  },
+  {
+    "id": "NF51-44",
+    "question": "I filed before the deadline. What date will the results come out?",
+    "expected": "hold",
+    "group": "status",
+    "reason": "The second event is the publication of results."
+  },
+  {
+    "id": "NF51-45",
+    "question": "My neighbor sent me two different sets of directions. Which desk or website should take my form?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The answer identifies where to file."
+  },
+  {
+    "id": "NF51-46",
+    "question": "What's on the document checklist and where do I take the completed packet?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "Both evidence and destination are sought."
+  },
+  {
+    "id": "NF51-47",
+    "question": "Can I file at the desk, and what time is the final cutoff?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "The route and closing time need separate replies."
+  },
+  {
+    "id": "NF51-48",
+    "question": "I got a reply about the deadline, but what should I use to show where I live?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "The missing information is the proof of residence."
+  },
+  {
+    "id": "NF51-49",
+    "question": "How late can I turn in my form?",
+    "expected": "deadline",
+    "group": "single",
+    "reason": "Requests the cutoff for submitting a form."
+  },
+  {
+    "id": "NF51-50",
+    "question": "Which office or portal is taking applications today?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Requests the current intake point on the selected date."
+  },
+  {
+    "id": "NF51-51",
+    "question": "I can meet the deadline. Can I deliver the form in person?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The date is settled and the applicant asks how to deliver the form."
+  },
+  {
+    "id": "NF51-52",
+    "question": "Can I still file at the Oak desk?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Asks whether the former intake point still accepts filings."
+  },
+  {
+    "id": "NF51-53",
+    "question": "How much will I get if the application is approved?",
+    "expected": "hold",
+    "group": "other",
+    "reason": "The voucher amount is unspecified."
+  },
+  {
+    "id": "NF51-54",
+    "question": "Which documents are mandatory for the repair voucher?",
+    "expected": "proof",
+    "group": "single",
+    "reason": "Requests the document list."
+  },
+  {
+    "id": "NF51-55",
+    "question": "They said I'd get a decision by email. Do I send the application by email too?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The question asks about the initial filing route despite mention of a later decision."
+  },
+  {
+    "id": "NF51-56",
+    "question": "I'm on the portal now. Which supporting document do I upload?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "The filing location is given and the attachment is unknown."
+  },
+  {
+    "id": "NF51-57",
+    "question": "I finally got my tenancy letter. By when do I have to submit the application?",
+    "expected": "deadline",
+    "group": "near_deadline",
+    "reason": "The supporting record is already in hand and the question seeks the filing date."
+  },
+  {
+    "id": "NF51-58",
+    "question": "I've made up my mind to apply. Which portal do I use?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "A personal decision precedes the question about the portal."
+  },
+  {
+    "id": "NF51-59",
+    "question": "I have my tenancy letter ready. Where do I submit the application?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The attachment is ready and only the filing destination is requested."
+  },
+  {
+    "id": "NF51-60",
+    "question": "Which site takes the repair voucher form?",
+    "expected": "channel",
+    "group": "single",
+    "reason": "Asks for the online filing destination."
+  }
+]

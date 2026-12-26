@@ -6,17 +6,17 @@
 <div class="dot">Local · simulated</div></div></header>
 <main><section id="desk">
 <div class="kicker">01　/　VOUCHER DESK</div>
-<h1>Which notice still counts?</h1><p class="intro">Check a claim against the notices in force on a specific day. All examples are fictional.</p>
+<h1>Which notice still counts?</h1><p class="intro">Pick a subject or type a question. Confirm the subject before looking up a rule. Fictional notices only.</p>
 <div class="grid">
 <form id="ask"><div class="line"><label>Program<select id="program"><option value="repair">Repair voucher</option><option value="meal">Meal voucher</option></select></label>
 <label>As of · KST<input id="day" type="date" min="2026-11-25" max="2026-12-26" value="2026-12-18" required></label></div>
 <label for="question">Your question · English or Korean</label>
-<textarea rows="2" maxlength="220" required autocomplete="off" spellcheck="false" id="question">Where do I send my application?</textarea>
+<textarea rows="2" maxlength="220" required autocomplete="off" spellcheck="false" id="question" placeholder="Try asking when you will hear back."></textarea>
 <div class="chips"><button type="button" data-q="channel">Where to apply</button><button type="button" data-q="deadline">Deadline</button><button type="button" data-q="proof">Documents</button></div>
 <button class="primary" id="go" type="submit">Check notices <span>→</span></button>
-<p class="mini">Use a made-up question. No personal details. Only the last topic stays in this tab for follow-ups.</p>
+<p class="mini">Fictional questions only. Typed text goes to the local classifier. A lookup uses only the selected topic, program and date.</p>
 </form>
-<div id="result" aria-live="polite"><div class="empty">Checking the example…</div></div>
+<div id="result" aria-live="polite" tabindex="-1"><div class="empty">Choose a subject or type a question.</div></div>
 </div>
 <div class="time"><div><span class="kicker">REPLAY THE SAME QUESTION</span><p id="memory">Run a check to pin the topic.</p></div><div id="dates"></div></div>
 <div class="tabs"><button data-pane="evidence" aria-pressed="true">Evidence</button><button data-pane="trace" aria-pressed="false">TraceAI</button><button data-pane="evaluation" aria-pressed="false">Evaluation</button></div>
@@ -30,8 +30,9 @@
 <section id="audit" hidden>
 <div class="kicker">04　/　FIELD NOTES</div>
 <div class="spread audithead"><h1>What did we miss?</h1><button class="primary" id="rerun">Run audit again</button></div>
-<div class="tabs audittabs"><button data-insight="mismatch" aria-pressed="true">Wrong question</button><button data-insight="public" aria-pressed="false">Real deadline</button><button data-insight="sample" aria-pressed="false">Fresh questions</button></div>
+<div class="tabs audittabs"><button data-insight="mismatch" aria-pressed="true">Wrong question</button><button data-insight="public" aria-pressed="false">Real deadline</button><button data-insight="sample" aria-pressed="false">Earlier sample</button><button data-insight="pairs" aria-pressed="false">32 pairs</button></div>
 <div id="insight" aria-live="polite"></div>
+<div id="paired" hidden aria-live="polite"></div>
 </section>
 <div id="error" role="alert" hidden></div></main>
 <footer>Noticefold　 /　 Synthetic training desk <span>No applications are sent. Nothing here is an actual benefit rule.</span></footer>

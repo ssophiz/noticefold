@@ -1,0 +1,578 @@
+[
+  {
+    "id": "P01-en",
+    "pair": "P01",
+    "lang": "en",
+    "question": "What do I need to attach to my repair voucher application?",
+    "expected": "proof",
+    "group": "ordinary",
+    "reason": "N06 gives the required attachment."
+  },
+  {
+    "id": "P01-ko",
+    "pair": "P01",
+    "lang": "ko",
+    "question": "수리 바우처 신청할 때 뭘 첨부해야 하나요?",
+    "expected": "proof",
+    "group": "ordinary",
+    "reason": "N06 gives the required attachment."
+  },
+  {
+    "id": "P02-en",
+    "pair": "P02",
+    "lang": "en",
+    "question": "Where do I turn in my application?",
+    "expected": "channel",
+    "group": "ordinary",
+    "reason": "N02 specifies the submission destination."
+  },
+  {
+    "id": "P02-ko",
+    "pair": "P02",
+    "lang": "ko",
+    "question": "신청서는 어디에 내면 되나요?",
+    "expected": "channel",
+    "group": "ordinary",
+    "reason": "N02 specifies the submission destination."
+  },
+  {
+    "id": "P03-en",
+    "pair": "P03",
+    "lang": "en",
+    "question": "I rent a room and the bills aren't in my name. Can I still qualify?",
+    "expected": "hold",
+    "group": "eligibility",
+    "reason": "No rule establishes personal eligibility."
+  },
+  {
+    "id": "P03-ko",
+    "pair": "P03",
+    "lang": "ko",
+    "question": "방 하나만 세 들어 살고 공과금도 제 명의가 아닌데 지원 대상이 될까요?",
+    "expected": "hold",
+    "group": "eligibility",
+    "reason": "No rule establishes personal eligibility."
+  },
+  {
+    "id": "P04-en",
+    "pair": "P04",
+    "lang": "en",
+    "question": "When do applications close?",
+    "expected": "deadline",
+    "group": "ordinary",
+    "reason": "N03 sets the filing cutoff."
+  },
+  {
+    "id": "P04-ko",
+    "pair": "P04",
+    "lang": "ko",
+    "question": "신청은 언제 마감돼요?",
+    "expected": "deadline",
+    "group": "ordinary",
+    "reason": "N03 sets the filing cutoff."
+  },
+  {
+    "id": "P05-en",
+    "pair": "P05",
+    "lang": "en",
+    "question": "Can I still drop it off at the Oak desk in a sealed envelope?",
+    "expected": "channel",
+    "group": "boundary",
+    "reason": "N02 explicitly ends the old intake route."
+  },
+  {
+    "id": "P05-ko",
+    "pair": "P05",
+    "lang": "ko",
+    "question": "아직도 봉투에 밀봉해서 오크 창구에 가져가면 받아 주나요?",
+    "expected": "channel",
+    "group": "boundary",
+    "reason": "N02 explicitly ends the old intake route."
+  },
+  {
+    "id": "P06-en",
+    "pair": "P06",
+    "lang": "en",
+    "question": "My copy says January 8. What's the new cutoff for getting this in?",
+    "expected": "deadline",
+    "group": "boundary",
+    "reason": "N03 replaces the first filing date."
+  },
+  {
+    "id": "P06-ko",
+    "pair": "P06",
+    "lang": "ko",
+    "question": "제가 가진 안내문엔 1월 8일이라고 돼 있는데, 바뀐 접수 기한이 언제예요?",
+    "expected": "deadline",
+    "group": "boundary",
+    "reason": "N03 replaces the first filing date."
+  },
+  {
+    "id": "P07-en",
+    "pair": "P07",
+    "lang": "en",
+    "question": "Is a utility bill still on the list of things they'll take?",
+    "expected": "proof",
+    "group": "boundary",
+    "reason": "N06 supersedes both earlier lists."
+  },
+  {
+    "id": "P07-ko",
+    "pair": "P07",
+    "lang": "ko",
+    "question": "공과금 고지서도 아직 증빙으로 받아 주나요?",
+    "expected": "proof",
+    "group": "boundary",
+    "reason": "N06 supersedes both earlier lists."
+  },
+  {
+    "id": "P08-en",
+    "pair": "P08",
+    "lang": "en",
+    "question": "Where do I send the application and what do I include with it?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "Two separate requests concern the route and attachment."
+  },
+  {
+    "id": "P08-ko",
+    "pair": "P08",
+    "lang": "ko",
+    "question": "신청서를 어디로 보내야 하고 뭘 같이 내야 하나요?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "Two separate requests concern the route and attachment."
+  },
+  {
+    "id": "P09-en",
+    "pair": "P09",
+    "lang": "en",
+    "question": "I've got my tenancy letter. How much longer do I have to file?",
+    "expected": "deadline",
+    "group": "context",
+    "reason": "The attachment is ready. N03 answers the remaining timing question."
+  },
+  {
+    "id": "P09-ko",
+    "pair": "P09",
+    "lang": "ko",
+    "question": "임대차 확인서는 받았어요. 신청은 언제까지 할 수 있죠?",
+    "expected": "deadline",
+    "group": "context",
+    "reason": "The attachment is ready. N03 answers the remaining timing question."
+  },
+  {
+    "id": "P10-en",
+    "pair": "P10",
+    "lang": "en",
+    "question": "I uploaded my tenancy letter on time. Does that mean I'll get the voucher?",
+    "expected": "hold",
+    "group": "decision",
+    "reason": "The notices cannot predict an individual award."
+  },
+  {
+    "id": "P10-ko",
+    "pair": "P10",
+    "lang": "ko",
+    "question": "임대차 확인서를 기한 안에 올렸는데 그럼 바우처가 나오는 건가요?",
+    "expected": "hold",
+    "group": "decision",
+    "reason": "The notices cannot predict an individual award."
+  },
+  {
+    "id": "P11-en",
+    "pair": "P11",
+    "lang": "en",
+    "question": "My paperwork's ready. Which site do I use to send it in?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "N02 identifies the site. No document advice is sought."
+  },
+  {
+    "id": "P11-ko",
+    "pair": "P11",
+    "lang": "ko",
+    "question": "서류는 다 챙겼는데 어느 사이트에서 접수하죠?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "N02 identifies the site. No document advice is sought."
+  },
+  {
+    "id": "P12-en",
+    "pair": "P12",
+    "lang": "en",
+    "question": "I'm on the Cedar portal now. Which letter am I supposed to upload?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "The site is known. N06 identifies the letter."
+  },
+  {
+    "id": "P12-ko",
+    "pair": "P12",
+    "lang": "ko",
+    "question": "지금 시더 포털에 들어와 있는데 어떤 확인서를 올려야 해요?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "The site is known. N06 identifies the letter."
+  },
+  {
+    "id": "P13-en",
+    "pair": "P13",
+    "lang": "en",
+    "question": "The group chat says to include a passport scan. Do I actually need one?",
+    "expected": "proof",
+    "group": "boundary",
+    "reason": "N06 excludes photo ID. N04 is unofficial."
+  },
+  {
+    "id": "P13-ko",
+    "pair": "P13",
+    "lang": "ko",
+    "question": "단톡방에 여권 스캔본도 내라고 올라왔는데 진짜 필요한가요?",
+    "expected": "proof",
+    "group": "boundary",
+    "reason": "N06 excludes photo ID. N04 is unofficial."
+  },
+  {
+    "id": "P14-en",
+    "pair": "P14",
+    "lang": "en",
+    "question": "What's the last day to apply for the repair voucher?",
+    "expected": "deadline",
+    "group": "ordinary",
+    "reason": "N03 supplies the last filing day."
+  },
+  {
+    "id": "P14-ko",
+    "pair": "P14",
+    "lang": "ko",
+    "question": "수리 바우처 신청은 며칠까지예요?",
+    "expected": "deadline",
+    "group": "ordinary",
+    "reason": "N03 supplies the last filing day."
+  },
+  {
+    "id": "P15-en",
+    "pair": "P15",
+    "lang": "en",
+    "question": "I saw a couple of different notices. Which one applies now?",
+    "expected": "hold",
+    "group": "ambiguous",
+    "reason": "The relevant topic is unspecified."
+  },
+  {
+    "id": "P15-ko",
+    "pair": "P15",
+    "lang": "ko",
+    "question": "공지마다 말이 다르던데 지금은 어느 게 맞아요?",
+    "expected": "hold",
+    "group": "ambiguous",
+    "reason": "The relevant topic is unspecified."
+  },
+  {
+    "id": "P16-en",
+    "pair": "P16",
+    "lang": "en",
+    "question": "Someone in the group chat said to email a volunteer. Is that how I apply?",
+    "expected": "channel",
+    "group": "boundary",
+    "reason": "N02 specifies an exclusive route. N04 is unofficial."
+  },
+  {
+    "id": "P16-ko",
+    "pair": "P16",
+    "lang": "ko",
+    "question": "단톡방에서 자원봉사자한테 이메일로 보내라던데 그렇게 신청하는 게 맞나요?",
+    "expected": "channel",
+    "group": "boundary",
+    "reason": "N02 specifies an exclusive route. N04 is unofficial."
+  },
+  {
+    "id": "P17-en",
+    "pair": "P17",
+    "lang": "en",
+    "question": "What size PDF can I upload to the portal?",
+    "expected": "hold",
+    "group": "unsupported",
+    "reason": "No file size limit is stated."
+  },
+  {
+    "id": "P17-ko",
+    "pair": "P17",
+    "lang": "ko",
+    "question": "포털에 PDF 파일을 몇 메가까지 올릴 수 있나요?",
+    "expected": "hold",
+    "group": "unsupported",
+    "reason": "No file size limit is stated."
+  },
+  {
+    "id": "P18-en",
+    "pair": "P18",
+    "lang": "en",
+    "question": "What counts as proof for this voucher?",
+    "expected": "proof",
+    "group": "ordinary",
+    "reason": "N06 identifies the accepted evidence."
+  },
+  {
+    "id": "P18-ko",
+    "pair": "P18",
+    "lang": "ko",
+    "question": "이 바우처는 증빙으로 뭘 인정해 주나요?",
+    "expected": "proof",
+    "group": "ordinary",
+    "reason": "N06 identifies the accepted evidence."
+  },
+  {
+    "id": "P19-en",
+    "pair": "P19",
+    "lang": "en",
+    "question": "On the final day, do I have until midnight or is there an earlier cutoff?",
+    "expected": "deadline",
+    "group": "boundary",
+    "reason": "N03 gives an exact closing time."
+  },
+  {
+    "id": "P19-ko",
+    "pair": "P19",
+    "lang": "ko",
+    "question": "접수 마지막 날은 자정까지인가요, 아니면 더 일찍 마감하나요?",
+    "expected": "deadline",
+    "group": "boundary",
+    "reason": "N03 gives an exact closing time."
+  },
+  {
+    "id": "P20-en",
+    "pair": "P20",
+    "lang": "en",
+    "question": "How do I submit a repair voucher application?",
+    "expected": "channel",
+    "group": "ordinary",
+    "reason": "N02 answers the requested submission method."
+  },
+  {
+    "id": "P20-ko",
+    "pair": "P20",
+    "lang": "ko",
+    "question": "수리 바우처는 어떻게 접수하면 돼요?",
+    "expected": "channel",
+    "group": "ordinary",
+    "reason": "N02 answers the requested submission method."
+  },
+  {
+    "id": "P21-en",
+    "pair": "P21",
+    "lang": "en",
+    "question": "I know they extended the deadline. Do I still have to go in person to apply?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The extension is background. N02 answers the visit question."
+  },
+  {
+    "id": "P21-ko",
+    "pair": "P21",
+    "lang": "ko",
+    "question": "기한 연장된 건 알아요. 신청하려면 여전히 직접 가야 돼요?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "The extension is background. N02 answers the visit question."
+  },
+  {
+    "id": "P22-en",
+    "pair": "P22",
+    "lang": "en",
+    "question": "Which document do I need, and when's the last day to file?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "Both the evidence and filing date are requested."
+  },
+  {
+    "id": "P22-ko",
+    "pair": "P22",
+    "lang": "ko",
+    "question": "어떤 서류를 준비해야 하고 신청은 며칠까지예요?",
+    "expected": "hold",
+    "group": "mixed",
+    "reason": "Both the evidence and filing date are requested."
+  },
+  {
+    "id": "P23-en",
+    "pair": "P23",
+    "lang": "en",
+    "question": "The deadline isn't the issue. Can I use an address letter instead of a tenancy letter?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "N06 settles the choice between two letters."
+  },
+  {
+    "id": "P23-ko",
+    "pair": "P23",
+    "lang": "ko",
+    "question": "마감일은 괜찮은데 임대차 확인서 대신 주소 확인서를 내도 돼요?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "N06 settles the choice between two letters."
+  },
+  {
+    "id": "P24-en",
+    "pair": "P24",
+    "lang": "en",
+    "question": "I know where to submit it. What time does filing close, Korean time?",
+    "expected": "deadline",
+    "group": "context",
+    "reason": "N03 states the closing time in KST."
+  },
+  {
+    "id": "P24-ko",
+    "pair": "P24",
+    "lang": "ko",
+    "question": "접수처는 알고 있어요. 한국 시간으로 몇 시에 신청이 마감되나요?",
+    "expected": "deadline",
+    "group": "context",
+    "reason": "N03 states the closing time in KST."
+  },
+  {
+    "id": "P25-en",
+    "pair": "P25",
+    "lang": "en",
+    "question": "Does the extension give us until the 15th of January to apply?",
+    "expected": "deadline",
+    "group": "boundary",
+    "reason": "N03 confirms the revised day subject to its stated time."
+  },
+  {
+    "id": "P25-ko",
+    "pair": "P25",
+    "lang": "ko",
+    "question": "연장돼서 1월 15일까지 신청할 수 있는 거 맞죠?",
+    "expected": "deadline",
+    "group": "boundary",
+    "reason": "N03 confirms the revised day subject to its stated time."
+  },
+  {
+    "id": "P26-en",
+    "pair": "P26",
+    "lang": "en",
+    "question": "Is online filing optional, or is it the only way to get this in?",
+    "expected": "channel",
+    "group": "boundary",
+    "reason": "N02 establishes whether the route is exclusive."
+  },
+  {
+    "id": "P26-ko",
+    "pair": "P26",
+    "lang": "ko",
+    "question": "온라인 접수도 되는 건가요, 아니면 온라인으로만 받나요?",
+    "expected": "channel",
+    "group": "boundary",
+    "reason": "N02 establishes whether the route is exclusive."
+  },
+  {
+    "id": "P27-en",
+    "pair": "P27",
+    "lang": "en",
+    "question": "When will I find out whether my application was approved?",
+    "expected": "hold",
+    "group": "decision",
+    "reason": "No decision timetable is provided."
+  },
+  {
+    "id": "P27-ko",
+    "pair": "P27",
+    "lang": "ko",
+    "question": "신청 결과는 언제쯤 알 수 있나요?",
+    "expected": "hold",
+    "group": "decision",
+    "reason": "No decision timetable is provided."
+  },
+  {
+    "id": "P28-en",
+    "pair": "P28",
+    "lang": "en",
+    "question": "Do I send a photo ID along with the tenancy letter?",
+    "expected": "proof",
+    "group": "boundary",
+    "reason": "N06 expressly addresses additional ID."
+  },
+  {
+    "id": "P28-ko",
+    "pair": "P28",
+    "lang": "ko",
+    "question": "임대차 확인서랑 사진이 있는 신분증을 같이 내야 하나요?",
+    "expected": "proof",
+    "group": "boundary",
+    "reason": "N06 expressly addresses additional ID."
+  },
+  {
+    "id": "P29-en",
+    "pair": "P29",
+    "lang": "en",
+    "question": "I can apply online, but I'm confused by the two checklists. What should I have ready?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "N06 resolves both checklists. The method is already understood."
+  },
+  {
+    "id": "P29-ko",
+    "pair": "P29",
+    "lang": "ko",
+    "question": "온라인 신청은 할 수 있는데 서류 목록이 두 가지라 헷갈려요. 뭘 준비하면 되죠?",
+    "expected": "proof",
+    "group": "context",
+    "reason": "N06 resolves both checklists. The method is already understood."
+  },
+  {
+    "id": "P30-en",
+    "pair": "P30",
+    "lang": "en",
+    "question": "If I miss the deadline by a day, can I get an exception?",
+    "expected": "hold",
+    "group": "unsupported",
+    "reason": "A filing cutoff does not establish an exception policy."
+  },
+  {
+    "id": "P30-ko",
+    "pair": "P30",
+    "lang": "ko",
+    "question": "마감일을 하루 넘기면 예외로 받아 줄 수 있나요?",
+    "expected": "hold",
+    "group": "unsupported",
+    "reason": "A filing cutoff does not establish an exception policy."
+  },
+  {
+    "id": "P31-en",
+    "pair": "P31",
+    "lang": "en",
+    "question": "I was told to use Cedar instead of the desk. By what date do I need to finish applying?",
+    "expected": "deadline",
+    "group": "context",
+    "reason": "N03 provides the date. The route is background."
+  },
+  {
+    "id": "P31-ko",
+    "pair": "P31",
+    "lang": "ko",
+    "question": "창구 대신 시더를 이용하라고 들었어요. 신청은 몇 월 며칠까지 마쳐야 하나요?",
+    "expected": "deadline",
+    "group": "context",
+    "reason": "N03 provides the date. The route is background."
+  },
+  {
+    "id": "P32-en",
+    "pair": "P32",
+    "lang": "en",
+    "question": "I've got the letter and I know the closing date. Where does the application go?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "Only the destination in N02 remains in question."
+  },
+  {
+    "id": "P32-ko",
+    "pair": "P32",
+    "lang": "ko",
+    "question": "확인서도 받았고 마감일도 알아요. 신청서는 어디로 내죠?",
+    "expected": "channel",
+    "group": "context",
+    "reason": "Only the destination in N02 remains in question."
+  }
+]

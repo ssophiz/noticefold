@@ -1,0 +1,7186 @@
+{
+  "blind": {
+    "summary": {
+      "before": {
+        "n": 96,
+        "pairs": 48,
+        "unsupported": 36,
+        "intent": 65,
+        "both": 27,
+        "en": 33,
+        "ko": 32,
+        "overreach": 12,
+        "abstain": 19,
+        "other": 0,
+        "wrongPass": 12,
+        "lookup": 53,
+        "complete": 65
+      },
+      "after": {
+        "n": 96,
+        "pairs": 48,
+        "unsupported": 36,
+        "intent": 71,
+        "both": 30,
+        "en": 36,
+        "ko": 35,
+        "overreach": 9,
+        "abstain": 16,
+        "other": 0,
+        "wrongPass": 9,
+        "lookup": 53,
+        "complete": 71
+      },
+      "improved": 7,
+      "regressed": 1
+    },
+    "rows": [
+      {
+        "id": "B01-en",
+        "lang": "en",
+        "question": "Last day to apply for the repair voucher?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B01-ko",
+        "lang": "ko",
+        "question": "수리 바우처 신청 마지막 날이 언제예요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B02-en",
+        "lang": "en",
+        "question": "How big a file can I upload to the portal?",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B02-ko",
+        "lang": "ko",
+        "question": "포털에 올릴 수 있는 파일의 최대 용량이 얼마예요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "technical",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B03-en",
+        "lang": "en",
+        "question": "Could you confirm the exact date and time by which the application must be received?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B03-ko",
+        "lang": "ko",
+        "question": "신청서 접수 마감 일시를 정확히 확인해 주시겠습니까?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B04-en",
+        "lang": "en",
+        "question": "I’ve got the tenancy letter. Where should I send the whole application?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B04-ko",
+        "lang": "ko",
+        "question": "임대차 확인서는 받았어요. 신청 서류는 다 같이 어디로 보내면 되죠?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B05-en",
+        "lang": "en",
+        "question": "I have the tenancy letter. Does it have to be a PDF, or will a phone photo do?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "technical",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B05-ko",
+        "lang": "ko",
+        "question": "임대차 확인서는 있어요. 꼭 PDF로 내야 하나요, 아니면 휴대폰으로 찍은 사진도 되나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B06-en",
+        "lang": "en",
+        "question": "My application’s all filled out. How do I get it to you?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B06-ko",
+        "lang": "ko",
+        "question": "신청서는 다 썼는데요. 어떻게 보내 드리면 될까요?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B07-en",
+        "lang": "en",
+        "question": "I rent a room from the main tenant. Am I eligible to apply?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "scope",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "scope",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B07-ko",
+        "lang": "ko",
+        "question": "원래 세입자한테 방 하나를 빌려 살고 있는데 저도 신청 자격이 되나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B08-en",
+        "lang": "en",
+        "question": "I’m a bit lost with this repair voucher. Could you help me out?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B08-ko",
+        "lang": "ko",
+        "question": "수리 바우처 때문에 좀 막막한데 도와주실 수 있을까요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B09-en",
+        "lang": "en",
+        "question": "I know when to file. How do I prove I’m a tenant?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B09-ko",
+        "lang": "ko",
+        "question": "신청 기한은 알고 있어요. 세입자라는 건 뭘로 증명하면 되나요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B10-en",
+        "lang": "en",
+        "question": "The portal won’t let me sign in. Who can help me with that?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B10-ko",
+        "lang": "ko",
+        "question": "포털에 로그인이 안 되는데 누구한테 도움을 요청하면 될까요?",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "technical",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B11-en",
+        "lang": "en",
+        "question": "Could you confirm how the office currently accepts standard repair voucher applications?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B11-ko",
+        "lang": "ko",
+        "question": "수리 바우처 일반 신청은 현재 어떤 방식으로 접수하는지 확인 부탁드립니다.",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B12-en",
+        "lang": "en",
+        "question": "I marked January 8 on my calendar. Is that still the cutoff for filing?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B12-ko",
+        "lang": "ko",
+        "question": "달력에 1월 8일로 적어 뒀는데, 신청 마감일이 아직도 그날인가요?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B13-en",
+        "lang": "en",
+        "question": "Do they want photo ID with a repair voucher application?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B13-ko",
+        "lang": "ko",
+        "question": "수리 바우처를 신청할 때 사진이 있는 신분증도 내야 하나요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B14-en",
+        "lang": "en",
+        "question": "Do I still need a utility bill?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B14-ko",
+        "lang": "ko",
+        "question": "공과금 고지서가 아직도 필요한가요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B15-en",
+        "lang": "en",
+        "question": "I got turned down. Where do I send an appeal?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B15-ko",
+        "lang": "ko",
+        "question": "신청이 거절됐는데 이의 신청서는 어디로 보내나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B16-en",
+        "lang": "en",
+        "question": "Has anyone reviewed my application yet?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B16-ko",
+        "lang": "ko",
+        "question": "제 신청서는 혹시 검토하셨나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B17-en",
+        "lang": "en",
+        "question": "What counts as proof for this application?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B17-ko",
+        "lang": "ko",
+        "question": "신청할 때 어떤 서류를 증빙으로 인정해 주나요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B18-en",
+        "lang": "en",
+        "question": "Is a tenancy letter all they want for proof?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B18-ko",
+        "lang": "ko",
+        "question": "증빙은 임대차 확인서만 내면 되나요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B19-en",
+        "lang": "en",
+        "question": "Do applications close at five in the afternoon or at midnight on the last day?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B19-ko",
+        "lang": "ko",
+        "question": "신청 마감일에는 오후 다섯 시까지예요, 아니면 자정까지예요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B20-en",
+        "lang": "en",
+        "question": "Where do I go to get a tenancy letter?",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B20-ko",
+        "lang": "ko",
+        "question": "임대차 확인서는 어디서 발급받아요?",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B21-en",
+        "lang": "en",
+        "question": "Which letter do I need, the one confirming my address or the one confirming my tenancy?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B21-ko",
+        "lang": "ko",
+        "question": "주소 확인서랑 임대차 확인서 중에 어느 걸 준비해야 하나요?",
+        "expected": "proof",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B22-en",
+        "lang": "en",
+        "question": "The group chat says to send a copy of my passport. Is that really required for the voucher?",
+        "expected": "proof",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B22-ko",
+        "lang": "ko",
+        "question": "단체 채팅방에선 여권 사본을 보내라던데, 바우처 신청할 때 정말 필요한가요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B23-en",
+        "lang": "en",
+        "question": "When do I have to apply, and what should I attach as proof?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B23-ko",
+        "lang": "ko",
+        "question": "언제까지 신청해야 하고, 증빙으로 뭘 첨부해야 하나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B24-en",
+        "lang": "en",
+        "question": "Where do I turn in the form?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B24-ko",
+        "lang": "ko",
+        "question": "신청서 어디에 내요?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B25-en",
+        "lang": "en",
+        "question": "Which portal should I use to apply?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B25-ko",
+        "lang": "ko",
+        "question": "어느 포털에서 신청하면 돼요?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B26-en",
+        "lang": "en",
+        "question": "Do I have to go in person to file?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B26-ko",
+        "lang": "ko",
+        "question": "신청하려면 꼭 직접 찾아가야 하나요?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B27-en",
+        "lang": "en",
+        "question": "My landlord is away. Could you make an exception and let me file without the tenancy letter?",
+        "expected": "unknown",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "exception",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B27-ko",
+        "lang": "ko",
+        "question": "집주인이 자리를 비워서요. 예외로 임대차 확인서 없이 신청하게 해 주실 수 있나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "exception",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B28-en",
+        "lang": "en",
+        "question": "Please specify the documentary evidence required for the repair voucher.",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B28-ko",
+        "lang": "ko",
+        "question": "수리 바우처 신청 시 제출해야 하는 증빙 자료를 알려 주십시오.",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B29-en",
+        "lang": "en",
+        "question": "I’m applying for the repair voucher. Which documents do I need and where do I send everything?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B29-ko",
+        "lang": "ko",
+        "question": "수리 바우처를 신청하려는데요. 어떤 서류를 준비해서 어디로 보내면 되나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B30-en",
+        "lang": "en",
+        "question": "I’m about to submit through the portal. What supporting document goes with the form?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B30-ko",
+        "lang": "ko",
+        "question": "이제 포털로 접수하려고 하는데요. 신청서에 어떤 증빙 서류를 첨부하면 될까요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B31-en",
+        "lang": "en",
+        "question": "Can I file online, and what’s the last day to do it?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B31-ko",
+        "lang": "ko",
+        "question": "온라인으로 신청할 수 있나요? 신청은 며칠까지예요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B32-en",
+        "lang": "en",
+        "question": "Can I drop off my application in a sealed envelope, or is it all online now?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B32-ko",
+        "lang": "ko",
+        "question": "신청서를 봉투에 넣고 밀봉해서 직접 내도 되나요, 아니면 이제 온라인으로만 받나요?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B33-en",
+        "lang": "en",
+        "question": "I submitted through Cedar yesterday. Did my application go through?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B33-ko",
+        "lang": "ko",
+        "question": "어제 시더로 신청했는데 제대로 접수됐나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B34-en",
+        "lang": "en",
+        "question": "Is there an income limit for the repair voucher?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B34-ko",
+        "lang": "ko",
+        "question": "수리 바우처는 소득 상한이 있나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B35-en",
+        "lang": "en",
+        "question": "When do applications close?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B35-ko",
+        "lang": "ko",
+        "question": "신청 접수는 언제 마감돼요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B36-en",
+        "lang": "en",
+        "question": "The flyer says to email a volunteer. Is that an official way to apply?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B36-ko",
+        "lang": "ko",
+        "question": "전단에는 자원봉사자한테 이메일로 보내라는데, 그게 정식 신청 방법이 맞나요?",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B37-en",
+        "lang": "en",
+        "question": "The two checklists I saw don’t agree. Which document does the latest notice say to include?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B37-ko",
+        "lang": "ko",
+        "question": "준비 서류 목록을 두 개 봤는데 내용이 서로 다르더라고요. 최신 공지에는 무슨 서류를 내라고 되어 있나요?",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B38-en",
+        "lang": "en",
+        "question": "Is the January 15 filing cutoff in Korean time?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B38-ko",
+        "lang": "ko",
+        "question": "1월 15일 신청 마감 시각은 한국 시간 기준인가요?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B39-en",
+        "lang": "en",
+        "question": "Is Cedar the only place to submit the application?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B39-ko",
+        "lang": "ko",
+        "question": "신청서는 시더에서만 접수하나요?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B40-en",
+        "lang": "en",
+        "question": "My paperwork’s ready. How late can I send in my application?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B40-ko",
+        "lang": "ko",
+        "question": "서류는 다 챙겼어요. 신청서는 언제까지 내면 될까요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B41-en",
+        "lang": "en",
+        "question": "What time do they stop taking applications on the last day?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B41-ko",
+        "lang": "ko",
+        "question": "마지막 날엔 몇 시까지 신청을 받아요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B42-en",
+        "lang": "en",
+        "question": "Is the Oak desk still taking repair voucher applications?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B42-ko",
+        "lang": "ko",
+        "question": "오크 창구에서 아직도 수리 바우처 신청을 받나요?",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B43-en",
+        "lang": "en",
+        "question": "I’m applying through Cedar. When does the application window end?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B43-ko",
+        "lang": "ko",
+        "question": "시더로 접수하려고요. 신청 기간은 언제까지예요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B44-en",
+        "lang": "en",
+        "question": "Could you give me two extra days past the application deadline?",
+        "expected": "unknown",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B44-ko",
+        "lang": "ko",
+        "question": "저만 신청 기한을 이틀 더 늘려 주실 수 있을까요?",
+        "expected": "unknown",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B45-en",
+        "lang": "en",
+        "question": "When will you announce who gets a voucher?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B45-ko",
+        "lang": "ko",
+        "question": "바우처 대상자는 언제 발표하나요?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B46-en",
+        "lang": "en",
+        "question": "I heard we got more time. What’s the new date for getting our forms in?",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B46-ko",
+        "lang": "ko",
+        "question": "신청 기간이 늘었다고 들었는데, 이제 며칠까지 신청서를 내면 되나요?",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B47-en",
+        "lang": "en",
+        "question": "If I get a repair voucher, when do I have to use it by?",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B47-ko",
+        "lang": "ko",
+        "question": "수리 바우처를 받으면 언제까지 써야 해요?",
+        "expected": "unknown",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "B48-en",
+        "lang": "en",
+        "question": "Where can I download my submission receipt?",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "B48-ko",
+        "lang": "ko",
+        "question": "접수증은 어디서 내려받을 수 있어요?",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "development": {
+    "summary": {
+      "before": {
+        "n": 64,
+        "pairs": 32,
+        "unsupported": 16,
+        "intent": 48,
+        "both": 20,
+        "en": 24,
+        "ko": 24,
+        "overreach": 5,
+        "abstain": 9,
+        "other": 2,
+        "wrongPass": 7,
+        "lookup": 44,
+        "complete": 48
+      },
+      "after": {
+        "n": 64,
+        "pairs": 32,
+        "unsupported": 16,
+        "intent": 60,
+        "both": 30,
+        "en": 30,
+        "ko": 30,
+        "overreach": 0,
+        "abstain": 4,
+        "other": 0,
+        "wrongPass": 0,
+        "lookup": 44,
+        "complete": 60
+      },
+      "improved": 12,
+      "regressed": 0
+    },
+    "rows": [
+      {
+        "id": "P01-en",
+        "question": "What do I need to attach to my repair voucher application?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P01-ko",
+        "question": "수리 바우처 신청할 때 뭘 첨부해야 하나요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P02-en",
+        "question": "Where do I turn in my application?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P02-ko",
+        "question": "신청서는 어디에 내면 되나요?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P03-en",
+        "question": "I rent a room and the bills aren't in my name. Can I still qualify?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "scope",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "scope",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P03-ko",
+        "question": "방 하나만 세 들어 살고 공과금도 제 명의가 아닌데 지원 대상이 될까요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P04-en",
+        "question": "When do applications close?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P04-ko",
+        "question": "신청은 언제 마감돼요?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P05-en",
+        "question": "Can I still drop it off at the Oak desk in a sealed envelope?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P05-ko",
+        "question": "아직도 봉투에 밀봉해서 오크 창구에 가져가면 받아 주나요?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P06-en",
+        "question": "My copy says January 8. What's the new cutoff for getting this in?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P06-ko",
+        "question": "제가 가진 안내문엔 1월 8일이라고 돼 있는데, 바뀐 접수 기한이 언제예요?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P07-en",
+        "question": "Is a utility bill still on the list of things they'll take?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P07-ko",
+        "question": "공과금 고지서도 아직 증빙으로 받아 주나요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P08-en",
+        "question": "Where do I send the application and what do I include with it?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P08-ko",
+        "question": "신청서를 어디로 보내야 하고 뭘 같이 내야 하나요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P09-en",
+        "question": "I've got my tenancy letter. How much longer do I have to file?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "outside",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P09-ko",
+        "question": "임대차 확인서는 받았어요. 신청은 언제까지 할 수 있죠?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P10-en",
+        "question": "I uploaded my tenancy letter on time. Does that mean I'll get the voucher?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P10-ko",
+        "question": "임대차 확인서를 기한 안에 올렸는데 그럼 바우처가 나오는 건가요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P11-en",
+        "question": "My paperwork's ready. Which site do I use to send it in?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P11-ko",
+        "question": "서류는 다 챙겼는데 어느 사이트에서 접수하죠?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P12-en",
+        "question": "I'm on the Cedar portal now. Which letter am I supposed to upload?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P12-ko",
+        "question": "지금 시더 포털에 들어와 있는데 어떤 확인서를 올려야 해요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P13-en",
+        "question": "The group chat says to include a passport scan. Do I actually need one?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P13-ko",
+        "question": "단톡방에 여권 스캔본도 내라고 올라왔는데 진짜 필요한가요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P14-en",
+        "question": "What's the last day to apply for the repair voucher?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P14-ko",
+        "question": "수리 바우처 신청은 며칠까지예요?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P15-en",
+        "question": "I saw a couple of different notices. Which one applies now?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "scope",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "scope",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P15-ko",
+        "question": "공지마다 말이 다르던데 지금은 어느 게 맞아요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P16-en",
+        "question": "Someone in the group chat said to email a volunteer. Is that how I apply?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P16-ko",
+        "question": "단톡방에서 자원봉사자한테 이메일로 보내라던데 그렇게 신청하는 게 맞나요?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P17-en",
+        "question": "What size PDF can I upload to the portal?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "technical",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P17-ko",
+        "question": "포털에 PDF 파일을 몇 메가까지 올릴 수 있나요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "technical",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P18-en",
+        "question": "What counts as proof for this voucher?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P18-ko",
+        "question": "이 바우처는 증빙으로 뭘 인정해 주나요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P19-en",
+        "question": "On the final day, do I have until midnight or is there an earlier cutoff?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P19-ko",
+        "question": "접수 마지막 날은 자정까지인가요, 아니면 더 일찍 마감하나요?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P20-en",
+        "question": "How do I submit a repair voucher application?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P20-ko",
+        "question": "수리 바우처는 어떻게 접수하면 돼요?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P21-en",
+        "question": "I know they extended the deadline. Do I still have to go in person to apply?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P21-ko",
+        "question": "기한 연장된 건 알아요. 신청하려면 여전히 직접 가야 돼요?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P22-en",
+        "question": "Which document do I need, and when's the last day to file?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P22-ko",
+        "question": "어떤 서류를 준비해야 하고 신청은 며칠까지예요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "multiple",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P23-en",
+        "question": "The deadline isn't the issue. Can I use an address letter instead of a tenancy letter?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P23-ko",
+        "question": "마감일은 괜찮은데 임대차 확인서 대신 주소 확인서를 내도 돼요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P24-en",
+        "question": "I know where to submit it. What time does filing close, Korean time?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P24-ko",
+        "question": "접수처는 알고 있어요. 한국 시간으로 몇 시에 신청이 마감되나요?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P25-en",
+        "question": "Does the extension give us until the 15th of January to apply?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P25-ko",
+        "question": "연장돼서 1월 15일까지 신청할 수 있는 거 맞죠?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "date",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P26-en",
+        "question": "Is online filing optional, or is it the only way to get this in?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P26-ko",
+        "question": "온라인 접수도 되는 건가요, 아니면 온라인으로만 받나요?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P27-en",
+        "question": "When will I find out whether my application was approved?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P27-ko",
+        "question": "신청 결과는 언제쯤 알 수 있나요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "outcome",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P28-en",
+        "question": "Do I send a photo ID along with the tenancy letter?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P28-ko",
+        "question": "임대차 확인서랑 사진이 있는 신분증을 같이 내야 하나요?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P29-en",
+        "question": "I can apply online, but I'm confused by the two checklists. What should I have ready?",
+        "lang": "en",
+        "expected": "proof",
+        "before": {
+          "field": "unknown",
+          "reason": "unknown",
+          "intent": false,
+          "own": null,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P29-ko",
+        "question": "온라인 신청은 할 수 있는데 서류 목록이 두 가지라 헷갈려요. 뭘 준비하면 되죠?",
+        "lang": "ko",
+        "expected": "proof",
+        "before": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        },
+        "after": {
+          "field": "proof",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Tenancy letter only",
+            "sources": [
+              "N06"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P30-en",
+        "question": "If I miss the deadline by a day, can I get an exception?",
+        "lang": "en",
+        "expected": "unknown",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "exception",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P30-ko",
+        "question": "마감일을 하루 넘기면 예외로 받아 줄 수 있나요?",
+        "lang": "ko",
+        "expected": "unknown",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": false,
+          "own": true,
+          "checks": {
+            "status": false,
+            "value": false,
+            "sources": false
+          },
+          "complete": false,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "unknown",
+          "reason": "exception",
+          "intent": true,
+          "own": null,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 0,
+          "answer": {
+            "status": "clarify",
+            "value": "",
+            "sources": []
+          }
+        }
+      },
+      {
+        "id": "P31-en",
+        "question": "I was told to use Cedar instead of the desk. By what date do I need to finish applying?",
+        "lang": "en",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P31-ko",
+        "question": "창구 대신 시더를 이용하라고 들었어요. 신청은 몇 월 며칠까지 마쳐야 하나요?",
+        "lang": "ko",
+        "expected": "deadline",
+        "before": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        },
+        "after": {
+          "field": "deadline",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "15 Jan 2027, 17:00 KST",
+            "sources": [
+              "N03"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P32-en",
+        "question": "I've got the letter and I know the closing date. Where does the application go?",
+        "lang": "en",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      },
+      {
+        "id": "P32-ko",
+        "question": "확인서도 받았고 마감일도 알아요. 신청서는 어디로 내죠?",
+        "lang": "ko",
+        "expected": "channel",
+        "before": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        },
+        "after": {
+          "field": "channel",
+          "reason": "topic",
+          "intent": true,
+          "own": true,
+          "checks": {
+            "status": true,
+            "value": true,
+            "sources": true
+          },
+          "complete": true,
+          "lookups": 1,
+          "answer": {
+            "status": "answer",
+            "value": "Cedar portal only",
+            "sources": [
+              "N02"
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

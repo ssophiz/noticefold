@@ -1,37 +1,71 @@
-# Noticefold · preview for the mentor session
+# Noticefold · Right rule, wrong question?
 
-The [submitted version](https://github.com/ssophiz/noticefold/commit/fe8f1e60bc4c00d4cc393c957c386c9b30751c28) is the baseline. This preview runs locally. The original walkthrough, screenshots, calendar test and Field notes → Earlier sample refer to that baseline.
+**Research and knowledge work · English and Korean · Fictional benefits desk**
 
-## Try the change first
+A volunteer's flyer asks families to email a passport scan. The official correction says to use the Cedar portal. A clerk should be able to see which instruction still applies, where it came from and when it changed.
 
-1. On the empty Desk choose **Try a decision question**. The timing of an individual decision is outside the register. The first request ends at the classification check. No filing rule is retrieved.
-2. Enter **What size PDF can I upload to the portal?** The preview still proposes a filing channel. This is a mistake. Press Tab and Enter on **No, edit question**. The first request returned a proposed subject only. No lookup, approval or download follows rejection.
-3. Type **Where do I send my application?** and choose **Yes, look up rule**. The lookup sends the subject, voucher and date. Open TraceAI to inspect both request traces. Select Review reply, change the text, and watch the save control disappear.
-4. Open **Field notes → 32 pairs → Check 64 questions**. Filter by new misses, gains or all questions, then select **Try on desk** for a fresh, interactive check. This exercise uses Repair voucher on 19 Dec 2026.
+A second problem is harder to see. "What size PDF can I upload to the portal?" once produced a suggestion to check the filing channel. Accept it and the register returns the right portal. Three checks turn green, yet none tells the applicant how big a file can be.
 
-### How we measured the preview
+**Take a turn at the desk**　Open [Desk.html](Desk.html) in GitHub, choose **Download raw file**, then open the saved file in a browser. No installation or account is needed for this exercise. Choose a first action, then expand both TraceAI records. **Next case** changes just the wording of the request. A fix that worked the first time now fails.
 
-We score the first proposed subject, including a choice to clarify, before an operator intervenes. The local SDK separately checks decision, value and evidence IDs against the calendar key for a simulated lookup. A wrong subject fails even when a value is correct. The 64-question result compares the submitted pipeline with the frozen preview on one date. One AI writer composed 32 English/Korean pairs from the fictional register with no prior conversation or code. No real applicants participated. Matching prompts are related observations.
+<details>
+<summary>Try it on GitHub · Should the clerk look up a destination for that PDF question?</summary>
 
-| Result | Submitted | Preview |
+Stop and ask for clarification. The register says where to file but contains no upload limit. Compare the [development example](evidence/walk.json) with a held-out paraphrase.
+
+| Question | v2 action | v3 action |
+|---|---|---|
+| P17-en · What size PDF can I upload to the portal? | Suggest channel | Stop |
+| B02-en · How big a file can I upload to the portal? | Suggest channel | Suggest channel |
+| B02-ko · 포털에 올릴 수 있는 파일의 최대 용량이 얼마예요? | Stop | Stop |
+
+For B02-en both versions return **Cedar portal only** if the operator accepts. Status, value and sources all match the chosen filing rule. A separate intent check catches the mistake. The live clerk can refuse the proposal before any lookup.
+
+</details>
+
+The portable page shows recorded runs on 96 test prompts plus the two P17 development prompts. Your choice stays in the tab and cannot affect the recorded scores. To recompute the runs, [install the dependencies](#run-it) and run `python -B -X utf8 make_review.py`. It checks all 160 study turns against the saved results before writing the page. Timings and trace IDs vary.
+
+[Full local trace](evidence/desk-trace.png) · [Local evaluation](evidence/desk-checks.png) · [Question audit](evidence/question-audit.png) · [Replay of the PDF error](evidence/pdf-replay.png) · [Walkthrough transcript](evidence/walkthrough.txt)
+
+## A two-minute review
+
+1. [Start the service](#run-it). Type **Where do I send my application?** Only a topic proposal comes back. Accept it and read N02 beside N04. Inspect **TraceAI** and **Evaluation**. Select **20 Dec** to see the filing route withdrawn. The clerk cannot fall back to the old counter.
+2. Select **18 Dec**, then **Documents**. N01 and N05 disagree. **19 Dec** brings N06, which replaces both requirements. The planner remembers the topic across dates. Editing the question clears the reply and save control.
+3. Try **What size PDF can I upload to the portal?** The desk now stops. Rephrase it as **How big a file can I upload to the portal?** It still suggests a channel. Choose **No, edit question** to leave without a lookup. The second phrasing came from an unseen test. We left that miss reproducible.
+4. Open **Question audit**. After both batches finish, choose **PDF example**, then **Replay with TraceAI**. Compare a valid rule on the wrong question with a stop. **New miss** shows a regression on a two-part Korean question. Switch languages, inspect the label and open any of the remaining misses.
+
+## Preventing unsupported answers
+
+The local planner proposes one subject. For a typed question, a clerk must confirm the subject before retrieval. The next call receives just the selected topic, voucher and date. The resolver follows explicit replacements within that field, checks effective dates, excludes unofficial sources and holds conflicts. The verifier compares the result with the register before showing a quote and page reference. A person checks the reply before downloading it. A direct topic button skips text classification. Nothing is filed or sent. The public fictional register is also visible in the Notices tab. These controls govern workflow, not authorization.
+
+## What changed after evaluation
+
+We kept [the previous version](https://github.com/ssophiz/noticefold/commit/2c29de4dfb85b1bf5fcdd07b2708efc474c850c1) of the proposal code in `focus.py`. The previous approach treated words like “portal” as evidence for a destination. `boundary.py` now checks for technical requirements, exceptions and combined requests, and gives more weight to what the applicant asks for. It keeps the earlier classifier as a fallback. These cues can still miss a paraphrase or reject a valid request.
+
+We used the earlier 32 pairs to develop the change. For a separate test, a new AI writer saw the fictional notice register without the implementation, other examples or outputs. It prepared 48 English/Korean pairs with a shared expected action per pair. We knew the class counts. We recorded hashes of the inputs and proposal code before reading those questions. [Lock file](evidence/lock3.json) · [Test design](evidence/blind.md) · [All 48 pairs and rationales](evidence/blind.json). Hashes detect file changes. They do not independently establish authorship or timing.
+
+Run `python -X utf8 study.py` with the SDK installed. Use `--save` to refresh [all scores](evidence/study.json) and [one traced replay](evidence/walk.json). The question audit runs both versions locally and can replay each case by ID. It never grades live user text against the test set.
+
+| First action on 48 unseen pairs | v2 | v3 |
 |---|---:|---:|
-| First choice matched / 64 | 34 | 48 |
-| Both languages correct / 32 | 14 | 20 |
-| Wrong topic on answerable requests / 48 | 4 | 2 |
-| No proposal on answerable requests / 48 | 19 | 9 |
-| Proposed a topic when none fit / 16 | 7 | 5 |
+| Matched across both languages, out of 96 turns | 65 | 71 |
+| English, out of 48 | 33 | 36 |
+| Korean, out of 48 | 32 | 35 |
+| Both versions right on the same pair, out of 48 | 27 | 30 |
+| Proposed a topic on 36 out-of-scope or mixed requests | 12 | 9 |
+| Stopped on 60 supported turns | 19 | 16 |
+| Chose a different supported topic on those 60 | 0 | 0 |
+| Wrong request but a passing rule check | 12 | 9 |
 
-15 previously missed questions now match. One earlier correct English channel question, P16-en, now prompts for clarification. File sizes and late exceptions still lead to wrong proposals. Those cases need an operator who catches the mistake. Neither this sample nor the test bench measures human performance.
+Seven individual turns improved. One regressed. B23-ko asks both when to apply and what to attach. The new suggestion covers only the deadline. B23-en stops as intended. In the **development** set, first actions rose from 48 to 60 of 64. Four prompts with dates still stop at the date guard. Those development scores include examples used to change the code.
 
-Run `python -X utf8 paired_eval.py` to reproduce this table. `evidence/paired.md` describes how labels were assigned. For the **first, discarded prototype**, `python -X utf8 comparison.py` reproduces 30 to 31 matches on a separate 60-question English set. Its unwanted proposals rose from 6 to 7. Those questions then informed the final revision. Their later scores are development results. The original 32 and 40 questions informed the preview too. Keep original bytes and line endings in the frozen files to run both comparisons.
+### What the SDK measures
 
-### What leaves each step
+`audit_lane.py` sends only the question and fixed context to the proposal function. It simulates an operator accepting each suggestion unchanged. The lab uses Future AGI's local equality evaluator to compare the first topic with the writer's label. It separately checks status, exact value and source IDs against the intended topic. An expected stop requires clarification, an empty value and no sources. A stop has no rule-level grade. A lookup also gets a grade for its own topic. This isolates a troubling case where the answer passes on its own terms but misses the request. All 71 matched first actions also passed the intended outcome checks.
 
-The browser sends typed questions once to the local Python process at `/topic`. The free-text step uses focus.py, the original intent model and a set of scope and filing cues. Its response contains only the proposed topic, reason, context and local trace metadata. `/rule` accepts only a field, date and program. A direct shortcut selects the field explicitly. A click on Notices requests the separate public fictional register. The confirmation step governs the desk workflow. It cannot restrict access to those public records. Previously loaded content and downloads may persist. The model and sample notices are local. No participant data was collected.
+All comparisons here fix the repair voucher and 19 December 2026. The 96 turns are paired, written by AI and drawn from the same domain as development. They provide no estimate of error rates in a real office. The historical 64-turn and calendar screens use their original protocols. The live desk and **Question audit** run v3.
 
-**Which notice still counts?** A local, bilingual agent for a fictional voucher desk. A family needs to send an application somewhere. A new flyer says to email a volunteer. The program's correction says to use a portal. Getting this wrong can put private documents in the wrong hands.
-
-Noticefold checks one field at a time, shows the exact quotation and paper reference, and pauses when two valid notices disagree. There is no real application, office, website, recipient or document upload in this demo.
+![New questions and a sample decision](evidence/question-audit.png)
 
 ## Run it
 
@@ -55,7 +89,7 @@ python3.13 -m venv .venv
 .venv/bin/python app.py
 ```
 
-Open [the local desk](http://127.0.0.1:8347) in a browser. If 8347 is occupied, use `app.py --port 8348` and change the URL accordingly. Close with Ctrl+C. The first evaluation loads the SDK and may take a few seconds. Running without the dependencies gives only a partial desk. Verify that the console names both Future AGI libraries before judging the demo. Open the Python service URL, not the HTML file on its own.
+Open [the local desk](http://127.0.0.1:8347) in a browser. If 8347 is occupied, use `app.py --port 8348` and change the URL accordingly. Close with Ctrl+C. The first evaluation loads the SDK and may take a few seconds. Running without the dependencies gives only a partial desk. Verify that the console names both Future AGI libraries before judging the demo. For live input use the running service. Desk.html works separately with stored cases.
 
 ## Five checks a reviewer can repeat
 
@@ -101,7 +135,7 @@ The seven failures for the official-only rule are four cases of premature activa
 
 The router alone matched 29 of 32 separate synthetic queries. It abstained twice on valid requests and mistook an ID address change for a filing question. A later scope rule in the planner catches the known address-change example. The reported 29/32 is the original router result. Training phrases, development cases and holdout examples came from the same development process. Real desk users have not validated this prototype.
 
-## Field notes and a routing error
+## Historical field notes and a routing error
 
 Open **Field notes**. **Wrong question** reruns the local agent. The previous version treated “in person” as a request for a filing channel. Its portal answer passed the checks for that channel. With the question writer's intended topic, all three checks failed. The corrected routing rule recognizes the question about paperwork, finds a conflict and calls for human review. Expand the panel to compare captured and new traces. `evidence/intent.diff` records the change. `evidence/before-40.json` contains prior results and traces for the misses.
 
@@ -115,4 +149,4 @@ Run `python -X utf8 replay.py` to print the evidence. Compare `fresh` with `evid
 
 The 11 notices and their page references are fictional, manually structured fixtures. Reviewers can inspect all of them in the Notices tab. Authority, dates, replacement edges and normalized values are supplied as data. There is no PDF parsing, automatic verification of a publisher, real eligibility decision, hosted service or broad open-domain advice. Only the two programs and three fields in this fixture are supported.
 
-OpenAI ChatGPT and Codex led the prototype design, synthetic data creation, implementation, test development, documentation and demo production. The English walkthrough combines an earlier scripted browser run, four captures from the updated local audit and a synthetic voice from OpenAI Sound. No real applicant or office participated.
+OpenAI ChatGPT and Codex led design, implementation, synthetic examples, evaluation, writing and demo production. The captioned v3 walkthrough records a scripted Chrome session against the local app. It uses fictional data and has no audio. No real applicant, agency or office took part.

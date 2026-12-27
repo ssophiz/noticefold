@@ -7,6 +7,9 @@ const dayLabel=s=>new Date(s+"T00:00:00Z").toLocaleDateString("en-GB",{day:"nume
 const esc=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;");
 let state=null,meta=null,pane='evidence',previous=null,ticket=0,approved=false,bench=null;
 const reason={
+  technical:["No technical instructions.","The notices do not specify file sizes, formats or login requirements. Ask the portal operator."],
+  exception:["No authority to grant exceptions.","These notices give standard filing rules. Contact the issuer about individual circumstances."],
+  multiple:["Separate the requests.","Ask one question at a time so that a second request cannot disappear behind a correct first answer."],
   outcome:["No decision date on file.","The notices cover filing, documents and delivery. They cannot tell you about a personal decision, review or payment. Check with the issuing office."],
   outside:["Outside the register.","This desk cannot resolve that request. Ask the issuing office. No rule has been looked up."],
   private:["Leave personal details out.","Remove contact information and ask only about the voucher."],
@@ -187,7 +190,7 @@ function renderReport(){
       days[2].rows.map(x=>'<p>'+esc(x.id)+'　“'+esc(x.quote)+'”　·　'+esc(x.state)+'</p>').join('')+'</details>';
   }else{
     const withheld=f.misses.filter(x=>x.answer.status==='clarify').length;
-    body='<p class="eyebrow">SUBMITTED ROUTER　/　32 EARLIER QUESTIONS</p><h2>How often did the topic survive a rephrase?</h2>'+
+    body='<p class="eyebrow">V1 ROUTER　/　32 EARLIER QUESTIONS</p><h2>How often did the topic survive a rephrase?</h2>'+
       '<div class="metrics">'+[[f.passed,f.total,'Both languages'],[...f.by_language.en,'English'],[...f.by_language.ko,'Korean']].map(x=>'<div class="metric"><span>'+x[2]+'</span><strong>'+x[0]+' / '+x[1]+'</strong></div>').join('')+'</div>'+
       '<p>On '+withheld+' missed questions the desk asked for clarification. One reply described a deadline when the person was waiting for a decision. Check the interpreted topic before you use a reply.</p>'+
       '<p class="source45">A separate AI agent wrote these examples without seeing the code. No real applicants were tested.</p>'+
@@ -207,7 +210,7 @@ all('[data-insight]').forEach(b=>b.onclick=()=>{insight=b.dataset.insight;render
 async function loadBook(){try{meta=await api('/metadata');showBook()}catch(e){showError('Cannot load the notice library. Check the local service.')}}
 let pairPending=false;
 function pairPanel(){
- $('paired').innerHTML='<div class="pad"><h2>Did the same question survive translation?</h2><p>Compare the submitted router and this preview on 32 fictional requests, each written in Korean and English. The case file and answer key stay on this computer.</p><button class="primary" id="runPairs">Check 64 questions</button></div>';
+ $('paired').innerHTML='<div class="pad"><h2>Did the same question survive translation?</h2><p>Compare v1 and v2 on 32 fictional requests, each written in Korean and English. The case file and answer key stay on this computer.</p><button class="primary" id="runPairs">Check 64 questions</button></div>';
  $('runPairs').onclick=runPairs;
 }
 async function runPairs(){
@@ -219,18 +222,18 @@ async function runPairs(){
   const r=await api('/pairs',{}), s=r.submitted,c=r.candidate;
   const label=x=>x==='hold'?'Ask for clarification':topics[x];
   const measure=(x,y,name)=>'<div class="metric"><span>'+name+'</span><strong>'+x+' → '+y+'</strong></div>';
-  panel.innerHTML='<div class="eyebrow">REPAIR VOUCHER　/　19 DEC 2026　/　SUBMITTED → PREVIEW</div><h2>Did the same question survive translation?</h2>'+
+  panel.innerHTML='<div class="eyebrow">REPAIR VOUCHER　/　19 DEC 2026　/　V1 → V2</div><h2>Did the same question survive translation?</h2>'+
     '<div class="metrics">'+measure(s.match,c.match,'Correct first choice / 64')+measure(s.both,c.both,'Both languages right / 32')+measure(s.overreach,c.overreach,'Should have stopped / 16')+'</div>'+
-    '<p>Of 48 answerable questions, the preview suggested a wrong topic on '+c.wrong_topic+' and unnecessarily asked for clarification on '+c.unnecessary+'. On '+c.different+' pairs it made different choices across languages.</p>'+
+    '<p>Of 48 answerable questions, v2 suggested a wrong topic on '+c.wrong_topic+' and unnecessarily asked for clarification on '+c.unnecessary+'. On '+c.different+' pairs it made different choices across languages.</p>'+
     '<p class="mini">A separate AI writer used only the fictional register to label the pairs. No users participated. We counted the first proposed topic before correction. The evaluator also simulated a lookup to check the value and sources. These results are specific to one program and day.</p>'+
     '<div class="auditfoot"><span>'+esc(r.engine)+'</span><button class="soft" id="exportPairs">Save all 64 results</button><button class="soft" id="repeatPairs">Recheck</button></div>'+
-    '<div class="spread stage"><h3>Inspect a decision</h3><select aria-label="Choose cases" id="caseFilter"><option value="miss">Preview misses</option><option value="gain">Recovered cases</option><option value="regress">New misses</option><option value="all">All questions</option></select></div><div id="caseList"></div>';
+    '<div class="spread stage"><h3>Inspect a decision</h3><select aria-label="Choose cases" id="caseFilter"><option value="miss">V2 misses</option><option value="gain">Recovered cases</option><option value="regress">New misses</option><option value="all">All questions</option></select></div><div id="caseList"></div>';
   $('exportPairs').onclick=()=>download('noticefold-64.json',JSON.stringify(r,null,2),'application/json');
   $('repeatPairs').onclick=runPairs;
   const drawRows=()=>{
    const which=$('caseFilter').value;
    const cases=r.rows.filter(x=>which==='all'||(which==='miss'&&!x.candidate.match)||(which==='gain'&&!x.submitted.match&&x.candidate.match)||(which==='regress'&&x.submitted.match&&!x.candidate.match));
-   $('caseList').innerHTML=cases.map(x=>'<article class="case"><div class="tag">'+esc(x.id)+' · '+esc(x.group)+'</div><h3 lang="'+x.lang+'">'+esc(x.question)+'</h3><p class="mini">Submitted　'+label(x.submitted.field)+'　 /　 Preview　<b class="'+(x.candidate.match?'pass':'fail')+'">'+label(x.candidate.field)+'</b>　 /　 Expected　'+label(x.expected)+'</p><p>'+esc(x.reason)+'</p><button class="soft" data-example="'+esc(x.id)+'">Try on desk →</button></article>').join('')||'<p class="pad">No cases in this view.</p>';
+   $('caseList').innerHTML=cases.map(x=>'<article class="case"><div class="tag">'+esc(x.id)+' · '+esc(x.group)+'</div><h3 lang="'+x.lang+'">'+esc(x.question)+'</h3><p class="mini">V1　'+label(x.submitted.field)+'　 /　 V2　<b class="'+(x.candidate.match?'pass':'fail')+'">'+label(x.candidate.field)+'</b>　 /　 Expected　'+label(x.expected)+'</p><p>'+esc(x.reason)+'</p><button class="soft" data-example="'+esc(x.id)+'">Try on desk →</button></article>').join('')||'<p class="pad">No cases in this view.</p>';
    all('[data-example]').forEach(b=>b.onclick=()=>{
     const x=r.rows.find(v=>v.id===b.dataset.example);
     switchView('desk');dirty();pane='evidence';$('day').value=r.day;$('program').value=r.program;

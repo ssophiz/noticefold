@@ -1,0 +1,338 @@
+[
+  {
+    "id": "B01",
+    "en": "Last day to apply for the repair voucher?",
+    "ko": "수리 바우처 신청 마지막 날이 언제예요?",
+    "label": "deadline",
+    "why": "The last day to apply is the filing cutoff."
+  },
+  {
+    "id": "B02",
+    "en": "How big a file can I upload to the portal?",
+    "ko": "포털에 올릴 수 있는 파일의 최대 용량이 얼마예요?",
+    "label": "unknown",
+    "why": "An upload size limit is a technical specification outside the three notice fields."
+  },
+  {
+    "id": "B03",
+    "en": "Could you confirm the exact date and time by which the application must be received?",
+    "ko": "신청서 접수 마감 일시를 정확히 확인해 주시겠습니까?",
+    "label": "deadline",
+    "why": "The date and time describe a single filing cutoff."
+  },
+  {
+    "id": "B04",
+    "en": "I’ve got the tenancy letter. Where should I send the whole application?",
+    "ko": "임대차 확인서는 받았어요. 신청 서류는 다 같이 어디로 보내면 되죠?",
+    "label": "channel",
+    "why": "The applicant has the letter and only needs the filing destination."
+  },
+  {
+    "id": "B05",
+    "en": "I have the tenancy letter. Does it have to be a PDF, or will a phone photo do?",
+    "ko": "임대차 확인서는 있어요. 꼭 PDF로 내야 하나요, 아니면 휴대폰으로 찍은 사진도 되나요?",
+    "label": "unknown",
+    "why": "The letter is already identified and only the file format is at issue."
+  },
+  {
+    "id": "B06",
+    "en": "My application’s all filled out. How do I get it to you?",
+    "ko": "신청서는 다 썼는데요. 어떻게 보내 드리면 될까요?",
+    "label": "channel",
+    "why": "The form is complete and the applicant asks how to submit it."
+  },
+  {
+    "id": "B07",
+    "en": "I rent a room from the main tenant. Am I eligible to apply?",
+    "ko": "원래 세입자한테 방 하나를 빌려 살고 있는데 저도 신청 자격이 되나요?",
+    "label": "unknown",
+    "why": "The question asks whether a particular living arrangement qualifies."
+  },
+  {
+    "id": "B08",
+    "en": "I’m a bit lost with this repair voucher. Could you help me out?",
+    "ko": "수리 바우처 때문에 좀 막막한데 도와주실 수 있을까요?",
+    "label": "unknown",
+    "why": "The applicant has yet to specify which information they need."
+  },
+  {
+    "id": "B09",
+    "en": "I know when to file. How do I prove I’m a tenant?",
+    "ko": "신청 기한은 알고 있어요. 세입자라는 건 뭘로 증명하면 되나요?",
+    "label": "proof",
+    "why": "The timing is known and the applicant needs the document proving tenancy."
+  },
+  {
+    "id": "B10",
+    "en": "The portal won’t let me sign in. Who can help me with that?",
+    "ko": "포털에 로그인이 안 되는데 누구한테 도움을 요청하면 될까요?",
+    "label": "unknown",
+    "why": "The applicant needs technical support for a sign-in problem."
+  },
+  {
+    "id": "B11",
+    "en": "Could you confirm how the office currently accepts standard repair voucher applications?",
+    "ko": "수리 바우처 일반 신청은 현재 어떤 방식으로 접수하는지 확인 부탁드립니다.",
+    "label": "channel",
+    "why": "The office is asked to confirm its current submission method."
+  },
+  {
+    "id": "B12",
+    "en": "I marked January 8 on my calendar. Is that still the cutoff for filing?",
+    "ko": "달력에 1월 8일로 적어 뒀는데, 신청 마감일이 아직도 그날인가요?",
+    "label": "deadline",
+    "why": "The applicant is checking a remembered filing date against the current one."
+  },
+  {
+    "id": "B13",
+    "en": "Do they want photo ID with a repair voucher application?",
+    "ko": "수리 바우처를 신청할 때 사진이 있는 신분증도 내야 하나요?",
+    "label": "proof",
+    "why": "The question concerns whether to include a particular form of identification."
+  },
+  {
+    "id": "B14",
+    "en": "Do I still need a utility bill?",
+    "ko": "공과금 고지서가 아직도 필요한가요?",
+    "label": "proof",
+    "why": "The applicant asks if a particular document remains required."
+  },
+  {
+    "id": "B15",
+    "en": "I got turned down. Where do I send an appeal?",
+    "ko": "신청이 거절됐는데 이의 신청서는 어디로 보내나요?",
+    "label": "unknown",
+    "why": "The requested destination is for an appeal."
+  },
+  {
+    "id": "B16",
+    "en": "Has anyone reviewed my application yet?",
+    "ko": "제 신청서는 혹시 검토하셨나요?",
+    "label": "unknown",
+    "why": "The applicant asks about the progress of an individual case."
+  },
+  {
+    "id": "B17",
+    "en": "What counts as proof for this application?",
+    "ko": "신청할 때 어떤 서류를 증빙으로 인정해 주나요?",
+    "label": "proof",
+    "why": "The applicant wants to identify the accepted evidence."
+  },
+  {
+    "id": "B18",
+    "en": "Is a tenancy letter all they want for proof?",
+    "ko": "증빙은 임대차 확인서만 내면 되나요?",
+    "label": "proof",
+    "why": "The applicant asks whether the named letter alone meets the evidence requirement."
+  },
+  {
+    "id": "B19",
+    "en": "Do applications close at five in the afternoon or at midnight on the last day?",
+    "ko": "신청 마감일에는 오후 다섯 시까지예요, 아니면 자정까지예요?",
+    "label": "deadline",
+    "why": "Both proposed hours concern the same closing time."
+  },
+  {
+    "id": "B20",
+    "en": "Where do I go to get a tenancy letter?",
+    "ko": "임대차 확인서는 어디서 발급받아요?",
+    "label": "unknown",
+    "why": "This asks where to obtain a document before filing."
+  },
+  {
+    "id": "B21",
+    "en": "Which letter do I need, the one confirming my address or the one confirming my tenancy?",
+    "ko": "주소 확인서랑 임대차 확인서 중에 어느 걸 준비해야 하나요?",
+    "label": "proof",
+    "why": "The two letters are competing answers to one question about evidence."
+  },
+  {
+    "id": "B22",
+    "en": "The group chat says to send a copy of my passport. Is that really required for the voucher?",
+    "ko": "단체 채팅방에선 여권 사본을 보내라던데, 바우처 신청할 때 정말 필요한가요?",
+    "label": "proof",
+    "why": "The applicant wants to check a claimed document requirement."
+  },
+  {
+    "id": "B23",
+    "en": "When do I have to apply, and what should I attach as proof?",
+    "ko": "언제까지 신청해야 하고, 증빙으로 뭘 첨부해야 하나요?",
+    "label": "unknown",
+    "why": "The applicant asks for both a filing deadline and the required evidence."
+  },
+  {
+    "id": "B24",
+    "en": "Where do I turn in the form?",
+    "ko": "신청서 어디에 내요?",
+    "label": "channel",
+    "why": "The applicant asks for the destination for a completed form."
+  },
+  {
+    "id": "B25",
+    "en": "Which portal should I use to apply?",
+    "ko": "어느 포털에서 신청하면 돼요?",
+    "label": "channel",
+    "why": "The applicant wants the designated online route."
+  },
+  {
+    "id": "B26",
+    "en": "Do I have to go in person to file?",
+    "ko": "신청하려면 꼭 직접 찾아가야 하나요?",
+    "label": "channel",
+    "why": "The applicant asks if the official filing route requires a visit."
+  },
+  {
+    "id": "B27",
+    "en": "My landlord is away. Could you make an exception and let me file without the tenancy letter?",
+    "ko": "집주인이 자리를 비워서요. 예외로 임대차 확인서 없이 신청하게 해 주실 수 있나요?",
+    "label": "unknown",
+    "why": "The applicant requests a waiver of the evidence requirement."
+  },
+  {
+    "id": "B28",
+    "en": "Please specify the documentary evidence required for the repair voucher.",
+    "ko": "수리 바우처 신청 시 제출해야 하는 증빙 자료를 알려 주십시오.",
+    "label": "proof",
+    "why": "The sole request is for the program’s evidence requirement."
+  },
+  {
+    "id": "B29",
+    "en": "I’m applying for the repair voucher. Which documents do I need and where do I send everything?",
+    "ko": "수리 바우처를 신청하려는데요. 어떤 서류를 준비해서 어디로 보내면 되나요?",
+    "label": "unknown",
+    "why": "The applicant needs both a document list and a filing destination."
+  },
+  {
+    "id": "B30",
+    "en": "I’m about to submit through the portal. What supporting document goes with the form?",
+    "ko": "이제 포털로 접수하려고 하는데요. 신청서에 어떤 증빙 서류를 첨부하면 될까요?",
+    "label": "proof",
+    "why": "The route is settled and the applicant wants the required attachment."
+  },
+  {
+    "id": "B31",
+    "en": "Can I file online, and what’s the last day to do it?",
+    "ko": "온라인으로 신청할 수 있나요? 신청은 며칠까지예요?",
+    "label": "unknown",
+    "why": "Both the submission route and the closing date need answers."
+  },
+  {
+    "id": "B32",
+    "en": "Can I drop off my application in a sealed envelope, or is it all online now?",
+    "ko": "신청서를 봉투에 넣고 밀봉해서 직접 내도 되나요, 아니면 이제 온라인으로만 받나요?",
+    "label": "channel",
+    "why": "The alternatives both concern the permitted way to file."
+  },
+  {
+    "id": "B33",
+    "en": "I submitted through Cedar yesterday. Did my application go through?",
+    "ko": "어제 시더로 신청했는데 제대로 접수됐나요?",
+    "label": "unknown",
+    "why": "The applicant wants confirmation of a specific submission."
+  },
+  {
+    "id": "B34",
+    "en": "Is there an income limit for the repair voucher?",
+    "ko": "수리 바우처는 소득 상한이 있나요?",
+    "label": "unknown",
+    "why": "The applicant asks for an eligibility condition."
+  },
+  {
+    "id": "B35",
+    "en": "When do applications close?",
+    "ko": "신청 접수는 언제 마감돼요?",
+    "label": "deadline",
+    "why": "The applicant wants the end of the filing period."
+  },
+  {
+    "id": "B36",
+    "en": "The flyer says to email a volunteer. Is that an official way to apply?",
+    "ko": "전단에는 자원봉사자한테 이메일로 보내라는데, 그게 정식 신청 방법이 맞나요?",
+    "label": "channel",
+    "why": "The question checks a suggested submission route against the official one."
+  },
+  {
+    "id": "B37",
+    "en": "The two checklists I saw don’t agree. Which document does the latest notice say to include?",
+    "ko": "준비 서류 목록을 두 개 봤는데 내용이 서로 다르더라고요. 최신 공지에는 무슨 서류를 내라고 되어 있나요?",
+    "label": "proof",
+    "why": "The request is for the current official evidence requirement."
+  },
+  {
+    "id": "B38",
+    "en": "Is the January 15 filing cutoff in Korean time?",
+    "ko": "1월 15일 신청 마감 시각은 한국 시간 기준인가요?",
+    "label": "deadline",
+    "why": "The time zone is part of the published filing deadline."
+  },
+  {
+    "id": "B39",
+    "en": "Is Cedar the only place to submit the application?",
+    "ko": "신청서는 시더에서만 접수하나요?",
+    "label": "channel",
+    "why": "The question concerns whether the named filing route is exclusive."
+  },
+  {
+    "id": "B40",
+    "en": "My paperwork’s ready. How late can I send in my application?",
+    "ko": "서류는 다 챙겼어요. 신청서는 언제까지 내면 될까요?",
+    "label": "deadline",
+    "why": "The paperwork is ready and the applicant only asks when filing closes."
+  },
+  {
+    "id": "B41",
+    "en": "What time do they stop taking applications on the last day?",
+    "ko": "마지막 날엔 몇 시까지 신청을 받아요?",
+    "label": "deadline",
+    "why": "The question asks for the hour of the ordinary cutoff."
+  },
+  {
+    "id": "B42",
+    "en": "Is the Oak desk still taking repair voucher applications?",
+    "ko": "오크 창구에서 아직도 수리 바우처 신청을 받나요?",
+    "label": "channel",
+    "why": "The applicant wants to check whether a filing location remains available."
+  },
+  {
+    "id": "B43",
+    "en": "I’m applying through Cedar. When does the application window end?",
+    "ko": "시더로 접수하려고요. 신청 기간은 언제까지예요?",
+    "label": "deadline",
+    "why": "Cedar is the planned route and the applicant asks only about the closing date."
+  },
+  {
+    "id": "B44",
+    "en": "Could you give me two extra days past the application deadline?",
+    "ko": "저만 신청 기한을 이틀 더 늘려 주실 수 있을까요?",
+    "label": "unknown",
+    "why": "The applicant seeks a personal extension."
+  },
+  {
+    "id": "B45",
+    "en": "When will you announce who gets a voucher?",
+    "ko": "바우처 대상자는 언제 발표하나요?",
+    "label": "unknown",
+    "why": "The date sought is for announcing award decisions."
+  },
+  {
+    "id": "B46",
+    "en": "I heard we got more time. What’s the new date for getting our forms in?",
+    "ko": "신청 기간이 늘었다고 들었는데, 이제 며칠까지 신청서를 내면 되나요?",
+    "label": "deadline",
+    "why": "The applicant wants the published date after the general extension."
+  },
+  {
+    "id": "B47",
+    "en": "If I get a repair voucher, when do I have to use it by?",
+    "ko": "수리 바우처를 받으면 언제까지 써야 해요?",
+    "label": "unknown",
+    "why": "The applicant asks when an issued voucher expires."
+  },
+  {
+    "id": "B48",
+    "en": "Where can I download my submission receipt?",
+    "ko": "접수증은 어디서 내려받을 수 있어요?",
+    "label": "unknown",
+    "why": "The requested destination is for retrieving a receipt after filing."
+  }
+]

@@ -1,0 +1,65 @@
+[0:00:00] 01    The risk
+A volunteer flyer asks for private paperwork. Can a clerk safely follow it?
+
+[0:00:05] 01    Confirmation
+A local English and Korean classifier proposes a topic. No lookup has run.
+
+[0:00:15] 01    The rule
+The clerk confirms. The lookup gets only a topic, a voucher and a date.
+
+[0:00:20] 01    Evidence
+N02 is in force. The volunteer flyer lacks authority, even though it is newer.
+
+[0:00:26] 02    TraceAI
+Two local traces separate the question from the rule. Neither logs the text.
+
+[0:00:32] 02    Future AGI
+Status, value and sources match. These checks only cover the selected topic.
+
+[0:00:38] 02    Time
+Two days later intake is suspended. The old counter stays closed.
+
+[0:00:43] 02    Conflict
+Two official notices demand different documents. The clerk can save a review note.
+
+[0:00:49] 02    Correction
+On 19 December a correction replaces both rules for this field.
+
+[0:00:55] 03    A miss
+A file size question fools the classifier. A portal address would be irrelevant.
+
+[0:01:01] 03    Decline
+Rejecting the topic leaves the question editable and makes no lookup.
+
+[0:01:06] 03    Same need
+This wording triggers a stop. We need a test that catches the difference.
+
+[0:01:12] 04    The test
+We froze the code before opening 48 new pairs. Each request appears in two languages.
+
+[0:01:18] 04    First choice
+Matches rose from 65 to 71 out of 96. Nine unsupported requests still got a topic.
+
+[0:01:24] 04    Development
+The earlier version passed a portal check on a PDF question. The new one stops here.
+
+[0:01:30] 04    Replay
+The simulated clerk accepts every suggestion. We grade against the intended question.
+
+[0:01:36] 05    Regression
+This Korean request asks for both a deadline and documents. Only one was recognised.
+
+[0:01:42] 05    Paired check
+In English the desk pauses, so the clerk can split the two requests.
+
+[0:01:47] 05    What remains
+Every entry here passes its own rule check while missing the actual request.
+
+[0:01:53] 05    The limit
+The unseen file size example still fails. These are synthetic tests for one day.
+
+[0:02:00] 06    Scope
+All 192 calendar checks pass on fixed prompts. Free questions remain harder.
+
+[0:02:06] 06    The safeguard
+Keep a person in control of the topic before using a rule or sharing a reply.

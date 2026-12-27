@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><title>Noticefold | Question audit</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/review.css"><script defer src="/review.js"></script></head>
+<body><header><div class="wrap bar"><a class="brand" href="/"><img src="/mark.svg" width="33" height="33" alt="">Noticefold</a><span class="fine">Question audit</span><a class="back" href="/">← Desk</a></div></header>
+<main class="wrap">
+<section class="top"><div><div class="meta">Repair voucher　/　19 Dec 2026</div>
+<h1>Right rule, wrong question?</h1></div>
+<button id="run" class="ink">Run both sets ↻</button></section>
+<p id="status" role="status">Running the local Future AGI checks…</p>
+<div id="results" hidden>
+<div class="row"><div class="switch" role="group" aria-label="Test set"><button id="blind" aria-pressed="true">Unseen · 96</button><button id="development" aria-pressed="false">Development · 64</button></div><p id="delta"></p></div>
+<section id="numbers" aria-label="First choice results"></section>
+<section class="paper" id="case">
+<div class="row"><div class="meta" id="code"></div>
+<div class="buttons"><button id="pdf">PDF example</button><button id="loss">New miss</button><button id="mate">Other language</button></div></div>
+<h2 id="turn"></h2><p id="expected"></p>
+<div id="versions"></div>
+<div class="row"><button id="replay" class="ink">Replay with TraceAI →</button><p id="comment"></p></div>
+<section id="traces" hidden aria-live="polite" tabindex="-1"></section>
+</section>
+<section class="records"><div class="row"><h2 id="count">Question list</h2>
+<label>Show <select id="filter"><option value="errors">v3 misses</option><option value="false">Wrong question, valid rule</option><option value="wins">Improved</option><option value="loss">New miss</option><option value="all">All questions</option></select></label></div>
+<div id="rows"></div></section>
+</div></main>
+<footer class="wrap"><p>Two AI-authored sets, one fictional program, one day. Each pair has an English and a Korean version. The 48 unseen pairs were kept apart until the proposal code was frozen. The 32 earlier pairs informed the change. No applicants took part.</p>
+<p>The exercise accepts each proposed topic unchanged to expose errors. The desk waits for a person to confirm. An unsupported request should stop before any lookup. Test labels never enter the desk.</p></footer>
+</body></html>

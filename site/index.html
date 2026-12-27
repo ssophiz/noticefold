@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
 <body><header><div class="bar"><div class="brand"><img src="/mark.svg" alt="">Noticefold</div>
 <nav aria-label="Workspace"><button data-view="desk" aria-current="page">Desk</button><button data-view="ledger">Notices</button><button data-view="lab">Test bench</button><button data-view="audit">Field notes</button></nav>
-<div class="dot">Local · simulated</div></div></header>
+<a class="studyLink" href="/review">Question audit ↗</a></div></header>
 <main><section id="desk">
 <div class="kicker">01　/　VOUCHER DESK</div>
 <h1>Which notice still counts?</h1><p class="intro">Pick a subject or type a question. Confirm the subject before looking up a rule. Fictional notices only.</p>
@@ -28,7 +28,8 @@
 <div class="labhead"><p>Future AGI checks the decision, value and source IDs against a separate key. Each case must pass all three.</p><button class="primary" id="run">Run 192 checks →</button></div>
 <div id="scores" aria-live="polite"></div><div id="breakdown"></div></section>
 <section id="audit" hidden>
-<div class="kicker">04　/　FIELD NOTES</div>
+<div class="kicker">04　/　FIELD NOTES · ARCHIVE</div>
+<p>These historical tests use v1 and v2. The desk runs v3. <a class="studyLink" href="/review">Compare v2 and v3 →</a></p>
 <div class="spread audithead"><h1>What did we miss?</h1><button class="primary" id="rerun">Run audit again</button></div>
 <div class="tabs audittabs"><button data-insight="mismatch" aria-pressed="true">Wrong question</button><button data-insight="public" aria-pressed="false">Real deadline</button><button data-insight="sample" aria-pressed="false">Earlier sample</button><button data-insight="pairs" aria-pressed="false">32 pairs</button></div>
 <div id="insight" aria-live="polite"></div>

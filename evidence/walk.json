@@ -1,0 +1,219 @@
+{
+  "id": "P17-en",
+  "question": "What size PDF can I upload to the portal?",
+  "lang": "en",
+  "expected": "unknown",
+  "before": {
+    "field": "channel",
+    "reason": "topic",
+    "intent": false,
+    "own": true,
+    "checks": {
+      "status": false,
+      "value": false,
+      "sources": false
+    },
+    "complete": false,
+    "lookups": 1,
+    "answer": {
+      "status": "answer",
+      "value": "Cedar portal only",
+      "sources": [
+        "N02"
+      ]
+    },
+    "intakeTrace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "e4a0567e8a9951723b056f8b382d1a0c",
+        "span_id": "9be55cd1ac6ab6f1",
+        "parent_id": null,
+        "duration_ms": 0.8081,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "e4a0567e8a9951723b056f8b382d1a0c",
+        "span_id": "3fd2d9d317c0c86a",
+        "parent_id": "9be55cd1ac6ab6f1",
+        "duration_ms": 0.5596,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "guard",
+        "kind": "GUARDRAIL",
+        "trace_id": "e4a0567e8a9951723b056f8b382d1a0c",
+        "span_id": "ab97a5b112164261",
+        "parent_id": "9be55cd1ac6ab6f1",
+        "duration_ms": 0.0164,
+        "status": "OK",
+        "attributes": {
+          "field": "channel",
+          "passed": true
+        }
+      }
+    ],
+    "ruleTrace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "67863563aa301b5f",
+        "parent_id": null,
+        "duration_ms": 1.0265,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "agent.run",
+        "kind": "AGENT",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "0e10e536250926ba",
+        "parent_id": "67863563aa301b5f",
+        "duration_ms": 0.6303,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "3ed9d9f9511f5a44",
+        "parent_id": "0e10e536250926ba",
+        "duration_ms": 0.0232,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "plan",
+        "kind": "CHAIN",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "e46ef6a7bfc3f294",
+        "parent_id": "0e10e536250926ba",
+        "duration_ms": 0.0132,
+        "status": "OK",
+        "attributes": {
+          "field": "channel"
+        }
+      },
+      {
+        "name": "retrieve",
+        "kind": "RETRIEVER",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "0d9190aec89dd88c",
+        "parent_id": "0e10e536250926ba",
+        "duration_ms": 0.0191,
+        "status": "OK",
+        "attributes": {
+          "field": "channel"
+        }
+      },
+      {
+        "name": "resolve",
+        "kind": "TOOL",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "f2a42a4906887d7c",
+        "parent_id": "0e10e536250926ba",
+        "duration_ms": 0.017,
+        "status": "OK",
+        "attributes": {
+          "count": 3
+        }
+      },
+      {
+        "name": "verify",
+        "kind": "GUARDRAIL",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "96f9c4b7fc032eb8",
+        "parent_id": "0e10e536250926ba",
+        "duration_ms": 0.0222,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      },
+      {
+        "name": "answer",
+        "kind": "TOOL",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "8a1663a5f382016a",
+        "parent_id": "0e10e536250926ba",
+        "duration_ms": 0.0111,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      },
+      {
+        "name": "evaluate",
+        "kind": "EVALUATOR",
+        "trace_id": "df0f629d54fd6ad189cc41e1cc46f2a0",
+        "span_id": "05893c9b123913c5",
+        "parent_id": "67863563aa301b5f",
+        "duration_ms": 0.1909,
+        "status": "OK",
+        "attributes": {
+          "status": "answer"
+        }
+      }
+    ]
+  },
+  "after": {
+    "field": "unknown",
+    "reason": "technical",
+    "intent": true,
+    "own": null,
+    "checks": {
+      "status": true,
+      "value": true,
+      "sources": true
+    },
+    "complete": true,
+    "lookups": 0,
+    "answer": {
+      "status": "clarify",
+      "value": "",
+      "sources": []
+    },
+    "intakeTrace": [
+      {
+        "name": "step",
+        "kind": "TOOL",
+        "trace_id": "8f9f56b865ca4b75f542b51199f03522",
+        "span_id": "21811fbcd5fc3dd2",
+        "parent_id": null,
+        "duration_ms": 1.1246,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "intent.classify",
+        "kind": "TOOL",
+        "trace_id": "8f9f56b865ca4b75f542b51199f03522",
+        "span_id": "0e15cf3afb658940",
+        "parent_id": "21811fbcd5fc3dd2",
+        "duration_ms": 0.891,
+        "status": "OK",
+        "attributes": {}
+      },
+      {
+        "name": "guard",
+        "kind": "GUARDRAIL",
+        "trace_id": "8f9f56b865ca4b75f542b51199f03522",
+        "span_id": "5eb09975b41d9336",
+        "parent_id": "21811fbcd5fc3dd2",
+        "duration_ms": 0.0173,
+        "status": "OK",
+        "attributes": {
+          "field": "unknown",
+          "passed": false
+        }
+      }
+    ],
+    "ruleTrace": []
+  }
+}

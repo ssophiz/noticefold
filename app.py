@@ -6,11 +6,12 @@ from pathlib import Path
 from urllib.parse import urlsplit
 from agent import run, new_trace, NOTICES, FIELDS, ENGINE, PROGRAMS, MODEL, iso_day
 from bench import score, benchmark, EVAL_ENGINE
-from focus import prompt
+from boundary import prompt
 from intake import chosen
 
 ASSETS=Path(__file__).resolve().parent/'site'
 STATIC={'/':'index.html','/style.css':'style.css','/app.js':'app.js','/mark.svg':'mark.svg'}
+STATIC.update({'/review':'review.html', '/review.js':'review.js', '/review.css':'review.css'})
 
 def perform(payload):
     if not isinstance(payload,dict): raise ValueError
@@ -65,6 +66,15 @@ class Handler(BaseHTTPRequestHandler):
             length=int(self.headers.get('Content-Length',0))
             if not 0<length<4096: raise ValueError
             data=json.loads(self.rfile.read(length))
+            if self.path in ('/study','/walk'):
+                import study
+                if not isinstance(data,dict) or set(data) != (set() if self.path=='/study' else {'id'}):
+                    raise ValueError
+                try:
+                    result = study.compare() if self.path=='/study' else study.walk(data['id'])
+                except (ImportError,RuntimeError):
+                    return self.respond(503,{'error':'Study paused. Check the local SDK installation and file hashes.'})
+                return self.respond(200,result)
             if self.path=='/topic':return self.respond(200,prompt(data))
             if self.path=='/rule':
                 result=perform(chosen(data))
